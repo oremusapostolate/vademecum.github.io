@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vade Mecum Sacerdotis Missionarii — Practical Guide for Traditional Catholic Missionary Priests</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            parchment: '#FAF8F3',
+            parchmentDark: '#F0EBE0',
+            crimson: {
+              DEFAULT: '#7A1C1C',
+              dark: '#571212',
+              light: '#962828',
+              tint: '#FBF2F2'
+            },
+            gold: {
+              DEFAULT: '#B08D57',
+              light: '#D4B782',
+              dark: '#856534',
+              tint: '#FBF7EE'
+            },
+            charcoal: '#1F2421',
+            ink: '#262B28'
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'Georgia', 'serif'],
+            crimsonPro: ['"Crimson Pro"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF8F3;
+      color: #1F2421;
+      font-family: "Crimson Pro", Georgia, "Times New Roman", serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0EBE0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B08D57;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7A1C1C;
+    }
+
+    /* Search Highlight */
+    mark.search-hl {
+      background-color: #FDE68A;
+      color: #571212;
+      padding: 0 2px;
+      border-radius: 2px;
+      font-weight: 600;
+    }
+
+    /* Scholastic Quotes & Latin Terms */
+    .scholastic-quote {
+      border-left: 3px solid #B08D57;
+      background-color: #FBF7EE;
+      padding: 0.75rem 1.05rem;
+      margin: 0.9rem 0;
+      font-style: italic;
+      color: #352F29;
+      border-radius: 0 0.5rem 0.5rem 0;
+    }
+
+    .latin-term {
+      font-style: italic;
+      color: #7A1C1C;
+      font-weight: 600;
+    }
+
+    .sources-box {
+      margin-top: 1.25rem;
+      padding: 0.9rem 1.1rem;
+      background-color: #F6F2E9;
+      border: 1px solid #DFD4C0;
+      border-left: 3px solid #7A1C1C;
+      border-radius: 0.5rem;
+    }
+
+    /* Jump flash animation */
+    @keyframes targetPulse {
+      0% { box-shadow: 0 0 0 0 rgba(176, 141, 87, 0.75); }
+      70% { box-shadow: 0 0 0 10px rgba(176, 141, 87, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(176, 141, 87, 0); }
+    }
+    .pulse-highlight {
+      animation: targetPulse 1.2s ease-out 2;
+    }
+
+    /* Print Stylesheet for Study Booklet */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 11.5pt !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .qa-answer {
+        display: block !important;
+      }
+      .qa-card {
+        break-inside: avoid;
+        border: 1px solid #CCCCCC !important;
+        box-shadow: none !important;
+        margin-bottom: 1.15rem !important;
+        page-break-inside: avoid;
+      }
+      header.sticky {
+        position: static !important;
+        border-bottom: 2px solid #7A1C1C !important;
+      }
+      .sources-box {
+        background: #F9F9F9 !important;
+        border: 1px solid #BBBBBB !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-crimson selection:text-white">
+
+  <!-- Top Ecclesiastical Banner -->
+  <div class="bg-crimson-dark text-gold-light text-[11px] sm:text-xs font-sans tracking-wider uppercase py-1.5 px-4 text-center border-b border-gold/40 no-print">
+    <span>Ad Majorem Dei Gloriam &bull; Instaurare Omnia in Christo &bull; Tradidi Quod et Accepi (1 Cor. 11:23)</span>
+  </div>
+
+  <!-- Sticky Top Header -->
+  <header class="sticky top-0 z-30 bg-parchment/95 backdrop-blur-md border-b-2 border-gold/60 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        
+        <!-- Title & Ecclesiastical Emblem -->
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-crimson text-gold-light flex items-center justify-center border-2 border-gold shadow-inner shrink-0" aria-hidden="true">
+            <svg class="w-7 h-7 sm:w-8 sm:h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2v20M7 7h10" stroke-linecap="round"/>
+              <circle cx="12" cy="7" r="3.2" stroke-opacity="0.4"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-cinzel text-lg sm:text-2xl md:text-[26px] font-bold text-crimson tracking-wide leading-tight">
+              Vade Mecum Sacerdotis Missionarii
+            </h1>
+            <p class="font-crimsonPro italic text-sm sm:text-base text-stone-700 font-medium">
+              Instaurare Omnia in Christo &mdash; Manuale ad Usum Sacerdotum Missionariorum
+            </p>
+            <p class="font-sans text-[11px] sm:text-xs text-stone-500 mt-0.5">
+              A Practical Guide for Traditional Catholic Missionary Priests Formed in the Spirit of Archbishop Marcel Lefebvre
+            </p>
+          </div>
+        </div>
+
+        <!-- Action Controls -->
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <button id="openEnchiridionBtn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-crimson hover:bg-crimson-dark text-white font-sans text-xs font-semibold shadow-sm transition cursor-pointer border border-gold/40">
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+            <span>Enchiridion</span>
+          </button>
+
+          <button id="togglePinnedViewBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer">
+            <svg class="w-4 h-4 text-gold-dark" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
+            </svg>
+            <span>My Breviary Pins (<span id="pinnedCount">0</span>)</span>
+          </button>
+
+          <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-white hover:bg-parchmentDark text-stone-700 font-sans text-xs font-semibold border border-stone-300 transition cursor-pointer" title="Print Filtered or Pinned Study Booklet">
+            <svg class="w-4 h-4 text-stone-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Print Study Sheet</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar & Expand/Collapse Row -->
+      <div class="mt-3.5 flex flex-col md:flex-row gap-2.5 items-stretch md:items-center no-print">
+        <div class="relative flex-1">
+          <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </span>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search questions, answers, Latin terms (epikeia, subsistent), 1917 Canons (Can. 209, 1098), Diwali, Novus Ordo, St. Thomas..."
+            class="w-full pl-10 pr-20 py-2 bg-white border border-stone-300 rounded-lg font-sans text-xs sm:text-sm text-charcoal placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-crimson/40 focus:border-crimson shadow-inner"
+          />
+          <button id="clearSearchBtn" class="hidden absolute inset-y-0 right-2 my-auto h-6 px-2.5 text-xs font-sans font-medium text-stone-600 hover:text-crimson bg-stone-100 rounded cursor-pointer">
+            Clear
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="expandAllBtn" class="px-3 py-2 rounded-lg bg-white hover:bg-parchmentDark text-stone-700 border border-stone-300 font-sans text-xs font-medium transition cursor-pointer">
+            Expand All
+          </button>
+          <button id="collapseAllBtn" class="px-3 py-2 rounded-lg bg-white hover:bg-parchmentDark text-stone-700 border border-stone-300 font-sans text-xs font-medium transition cursor-pointer">
+            Collapse All
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Summary & Priority Missionary Questions Strip -->
+  <section class="bg-parchmentDark/65 border-b border-gold/40 py-5 px-4 sm:px-6 lg:px-8 no-print">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-2 mb-3.5">
+        <div>
+          <span class="font-sans text-[11px] font-bold uppercase tracking-widest text-gold-dark">
+            Urgent Pastoral Reference for Missionary Chapels
+          </span>
+          <h2 class="font-cinzel text-base sm:text-lg font-bold text-crimson">
+            Priority Missionary Questions
+          </h2>
+        </div>
+        <p class="font-sans text-xs text-stone-600">
+          Click any card below to jump directly to the full Scholastic, Canonical &amp; Moral exposition:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <button onclick="jumpToQuestion('q1')" class="text-left group bg-white hover:bg-crimson-tint border border-gold/50 hover:border-crimson rounded-xl p-3.5 shadow-xs transition cursor-pointer flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-sans text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-crimson text-white">Priority &bull; Q.1</span>
+              <span class="text-crimson group-hover:translate-x-0.5 transition text-xs font-sans font-bold">&rarr;</span>
+            </div>
+            <h3 class="font-cinzel text-xs sm:text-sm font-bold text-charcoal group-hover:text-crimson">
+              Attending the Novus Ordo Missae
+            </h3>
+          </div>
+          <p class="font-sans text-[11px] text-stone-600 mt-1.5 leading-snug">
+            Active participation vs. passive presence, Ottaviani Intervention &amp; sanctifying Sunday.
+          </p>
+        </button>
+
+        <button onclick="jumpToQuestion('q2')" class="text-left group bg-white hover:bg-crimson-tint border border-gold/50 hover:border-crimson rounded-xl p-3.5 shadow-xs transition cursor-pointer flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-sans text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-crimson text-white">Priority &bull; Q.2</span>
+              <span class="text-crimson group-hover:translate-x-0.5 transition text-xs font-sans font-bold">&rarr;</span>
+            </div>
+            <h3 class="font-cinzel text-xs sm:text-sm font-bold text-charcoal group-hover:text-crimson">
+              Validity of Novus Ordo Priests (1968)
+            </h3>
+          </div>
+          <p class="font-sans text-[11px] text-stone-600 mt-1.5 leading-snug">
+            Matter, form, intention, positive doubt &amp; tutiorist conditional ordination.
+          </p>
+        </button>
+
+        <button onclick="jumpToQuestion('q7')" class="text-left group bg-white hover:bg-crimson-tint border border-gold/50 hover:border-crimson rounded-xl p-3.5 shadow-xs transition cursor-pointer flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-sans text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-crimson text-white">Priority &bull; Q.7</span>
+              <span class="text-crimson group-hover:translate-x-0.5 transition text-xs font-sans font-bold">&rarr;</span>
+            </div>
+            <h3 class="font-cinzel text-xs sm:text-sm font-bold text-charcoal group-hover:text-crimson">
+              Wishing Neighbors "Happy Diwali"
+            </h3>
+          </div>
+          <p class="font-sans text-[11px] text-stone-600 mt-1.5 leading-snug">
+            Communicatio in sacris, First Commandment, prasad &amp; charitable civil goodwill.
+          </p>
+        </button>
+
+        <button onclick="jumpToQuestion('q8')" class="text-left group bg-white hover:bg-crimson-tint border border-gold/50 hover:border-crimson rounded-xl p-3.5 shadow-xs transition cursor-pointer flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="font-sans text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-crimson text-white">Priority &bull; Q.8</span>
+              <span class="text-crimson group-hover:translate-x-0.5 transition text-xs font-sans font-bold">&rarr;</span>
+            </div>
+            <h3 class="font-cinzel text-xs sm:text-sm font-bold text-charcoal group-hover:text-crimson">
+              Reacting to Persecutions in India
+            </h3>
+          </div>
+          <p class="font-sans text-[11px] text-stone-600 mt-1.5 leading-snug">
+            Fortitude, charity to enemies, lawful self-defense &amp; pastoral duty under attack.
+          </p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Filter Tabs Bar -->
+  <div class="bg-white border-b border-stone-200 py-2.5 px-4 sm:px-6 lg:px-8 no-print">
+    <nav aria-label="Doctrinal and Pastoral Domains" class="max-w-7xl mx-auto flex items-center gap-1.5 overflow-x-auto pb-1">
+      <button data-cat="all" class="cat-pill px-3.5 py-1.5 rounded-full font-sans text-xs font-semibold whitespace-nowrap transition cursor-pointer bg-crimson text-white shadow-xs">
+        All Questions (34)
+      </button>
+      <button data-cat="theology" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        I. Theology &amp; Validity (6)
+      </button>
+      <button data-cat="philosophy" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        II. Philosophy &amp; India Apologetics (8)
+      </button>
+      <button data-cat="canon" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        III. 1917 Canon Law (5)
+      </button>
+      <button data-cat="moral" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        IV. Moral Casuistry (6)
+      </button>
+      <button data-cat="spirituality" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        V. Ignatian Spirituality (5)
+      </button>
+      <button data-cat="administration" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-parchment text-stone-700 border border-stone-300 hover:border-crimson">
+        VI. Chapel Administration (4)
+      </button>
+      <button data-cat="pinned" class="cat-pill px-3 py-1.5 rounded-full font-sans text-xs font-medium whitespace-nowrap transition cursor-pointer bg-gold-tint text-crimson-dark border border-gold/60 hover:border-crimson">
+        Pinned (<span id="tabPinnedCount">0</span>)
+      </button>
+    </nav>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+      
+      <!-- Left Quick-Reference Sidebar -->
+      <aside class="lg:col-span-4 xl:col-span-3 space-y-5 lg:sticky lg:top-40 no-print">
+        
+        <!-- Manual Scope Card -->
+        <div class="bg-white rounded-xl border border-stone-200 shadow-xs p-4">
+          <div class="flex items-center justify-between border-b border-stone-200 pb-2.5 mb-3">
+            <h2 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider">
+              Missionary Manual
+            </h2>
+            <span id="visibleCounter" class="font-sans text-xs font-semibold bg-crimson-tint text-crimson px-2.5 py-0.5 rounded-full">
+              34 Questions
+            </span>
+          </div>
+          <p class="text-[15px] leading-relaxed text-stone-700 mb-3">
+            A portable doctrinal, philosophical, canonical, and moral <span class="italic">vade mecum</span> for traditional Catholic priests formed in the spirit of Archbishop Marcel Lefebvre serving in missionary chapels, especially in India.
+          </p>
+          <div class="bg-gold-tint border border-gold/40 rounded-lg p-3 text-xs">
+            <p class="font-cinzel font-bold text-crimson-dark text-[11px] uppercase tracking-wider mb-1">
+              Scholastic Maxim
+            </p>
+            <p class="italic text-stone-800 text-sm">
+              "Parvus error in principio est magnus in fine." &mdash; St. Thomas Aquinas
+            </p>
+          </div>
+        </div>
+
+        <!-- 1917 Code Key Canons -->
+        <div class="bg-white rounded-xl border border-stone-200 shadow-xs p-4">
+          <h3 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider border-b border-stone-200 pb-2 mb-3">
+            1917 CIC Key Canons
+          </h3>
+          <ul class="space-y-2 text-xs font-sans text-stone-700">
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 209:</strong> <span class="italic">Ecclesia supplet</span> — Church supplies jurisdiction in common error or positive and probable doubt.
+            </li>
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 732 §2:</strong> Conditional administration of sacraments when prudent doubt of validity exists.
+            </li>
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 889–890:</strong> Absolute inviolability of the Sacramental Seal of Confession.
+            </li>
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 1098:</strong> Extraordinary form of Marriage before two witnesses in grave inconvenience lasting a month.
+            </li>
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 1258 &amp; 2316:</strong> Strict prohibition of active <span class="italic">communicatio in sacris</span> with non-Catholics.
+            </li>
+            <li class="p-2 rounded-lg bg-parchment border border-stone-200/70">
+              <strong class="text-crimson">Can. 1366 §2:</strong> Mandatory Thomistic formation according to the method, doctrine, and principles of St. Thomas.
+            </li>
+          </ul>
+          <button id="sidebarEnchiridionTrigger" class="mt-3 w-full py-2 px-3 rounded-lg bg-parchmentDark hover:bg-gold/25 text-crimson-dark font-sans text-xs font-semibold border border-gold/50 transition cursor-pointer">
+            Open Oath &amp; Enchiridion Drawer &rarr;
+          </button>
+        </div>
+
+        <!-- Authoritative Pillars -->
+        <div class="bg-white rounded-xl border border-stone-200 shadow-xs p-4">
+          <h3 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider border-b border-stone-200 pb-2 mb-2.5">
+            Pillars of Formation
+          </h3>
+          <ul class="text-xs font-sans text-stone-600 space-y-1.5 list-disc pl-4">
+            <li><strong class="text-charcoal">St. Thomas Aquinas:</strong> <span class="italic">Summa Theologiae</span> &amp; 24 Thomistic Theses</li>
+            <li><strong class="text-charcoal">Fr. R. Garrigou-Lagrange, O.P.:</strong> Thomistic Apologetics &amp; <span class="italic">Three Ages</span></li>
+            <li><strong class="text-charcoal">Pope St. Pius X:</strong> <span class="italic">Pascendi</span>, <span class="italic">Lamentabili</span> &amp; 1910 Oath</li>
+            <li><strong class="text-charcoal">Abp. Marcel Lefebvre:</strong> 1974 Doctrinal Declaration &amp; <span class="italic">Open Letter</span></li>
+            <li><strong class="text-charcoal">St. Ignatius of Loyola:</strong> <span class="italic">Spiritual Exercises</span> &amp; Rules</li>
+            <li><strong class="text-charcoal">Classic Casuists:</strong> St. Alphonsus, Slater, <span class="italic">The Casuist</span> (Vols. I–V), Fr. Denis Fahey</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Right Q&A Stream -->
+      <section class="lg:col-span-8 xl:col-span-9 space-y-4">
+        
+        <!-- Pinned Mode Banner -->
+        <div id="pinnedBanner" class="hidden bg-gold-tint border border-gold rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 no-print">
+          <div>
+            <h2 class="font-cinzel text-base font-bold text-crimson">My Breviary Pins &mdash; Quick Pastoral Reference</h2>
+            <p class="font-sans text-xs text-stone-700 mt-0.5">Displaying your bookmarked questions for rapid consultation during mission travel, confessionals, and sick calls.</p>
+          </div>
+          <button id="exitPinnedBtn" class="px-3.5 py-1.5 rounded-lg bg-crimson text-white font-sans text-xs font-semibold cursor-pointer shrink-0">
+            Show All 34 Questions
+          </button>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden bg-white rounded-xl border border-stone-200 p-10 text-center">
+          <p class="font-cinzel text-lg font-bold text-crimson mb-1">No Matching Questions Found</p>
+          <p class="font-sans text-xs sm:text-sm text-stone-600 mb-4">Try clearing your search terms or switching back to All Questions.</p>
+          <button id="resetAllFiltersBtn" class="px-4 py-2 rounded-lg bg-crimson text-white font-sans text-xs font-semibold cursor-pointer">
+            Reset Search &amp; Filters
+          </button>
+        </div>
+
+        <!-- Rendered Q&A Cards -->
+        <div id="qaList" class="space-y-4"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-crimson-dark text-parchment/90 border-t-2 border-gold mt-12 py-7 px-4 no-print">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <div class="text-center md:text-left">
+        <p class="font-cinzel text-sm font-bold text-gold-light tracking-wider">
+          VADE MECUM SACERDOTIS MISSIONARII
+        </p>
+        <p class="text-parchment/80 mt-1 font-sans">
+          For Traditional Catholic Missionary Priests Formed in the Spirit of Archbishop Marcel Lefebvre &bull; Faithful to the 1917 Code of Canon Law, the Traditional Roman Rite of St. Pius V, and Thomistic Scholasticism.
+        </p>
+      </div>
+      <div class="text-center md:text-right font-crimsonPro italic text-base text-gold-light">
+        "In eodem dogmate, eodem sensu, eademque sententia"
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Drawer: Canonical & Anti-Modernist Enchiridion -->
+  <div id="enchiridionModal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalBackdrop" class="fixed inset-0 bg-charcoal/75 backdrop-blur-xs transition-opacity"></div>
+    <div class="fixed inset-y-0 right-0 max-w-3xl w-full bg-parchment shadow-2xl border-l-2 border-gold flex flex-col z-10">
+      
+      <!-- Drawer Header -->
+      <div class="bg-crimson text-white px-5 sm:px-6 py-4 flex items-center justify-between border-b border-gold">
+        <div>
+          <h2 id="modalTitle" class="font-cinzel text-lg sm:text-xl font-bold text-gold-light">
+            Canonical &amp; Anti-Modernist Enchiridion
+          </h2>
+          <p class="font-sans text-xs text-parchment/80 mt-0.5">
+            Foundational Documents for Traditional Catholic Missionary Priests
+          </p>
+        </div>
+        <button id="closeEnchiridionBtn" class="p-2 rounded-lg bg-crimson-dark hover:bg-black/30 text-gold-light transition cursor-pointer" aria-label="Close Enchiridion">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Tabs -->
+      <div class="bg-parchmentDark px-5 sm:px-6 py-2.5 border-b border-stone-300 flex gap-2 overflow-x-auto font-sans text-xs">
+        <button data-tab="oath" class="ench-tab px-3 py-1.5 rounded-md font-semibold bg-crimson text-white cursor-pointer whitespace-nowrap">
+          1. 1910 Oath Against Modernism
+        </button>
+        <button data-tab="decl1974" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          2. 1974 Doctrinal Principles
+        </button>
+        <button data-tab="theses24" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          3. The 24 Thomistic Theses
+        </button>
+        <button data-tab="horarium" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          4. Missionary Daily Horarium
+        </button>
+      </div>
+
+      <!-- Drawer Body -->
+      <div id="enchiridionBody" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5 text-[16px] leading-relaxed text-ink">
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-crimson-dark text-white font-sans text-xs font-medium px-4 py-3 rounded-lg shadow-lg border border-gold flex items-center gap-2 no-print">
+    <span class="w-2 h-2 rounded-full bg-gold-light"></span>
+    <span id="toastMsg">Saved to My Breviary Pins</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // ENCHIRIDION DRAWER CONTENT (4 TABS)
+    // =========================================================================
+    const ENCHIRIDION_DATA = {
+      oath: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs">
+          <div class="border-b border-gold/40 pb-3 mb-4">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Pope St. Pius X &bull; Motu Proprio Sacrorum Antistitum (Sept. 1, 1910)</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">The Oath Against Modernism</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">Sworn prior to Sacred Ordination and assumption of ecclesiastical teaching or pastoral offices.</p>
+          </div>
+          <div class="space-y-3.5 text-justify">
+            <p>"I, N., firmly embrace and accept each and every definition that has been set forth and declared by the unerring teaching authority of the Church, especially those principal truths which are directly opposed to the errors of this day.</p>
+            <p><strong>First of all,</strong> I profess that God, the origin and end of all things, can be known with certainty by the natural light of reason from the created world (cf. Rom. 1:20), that is, from the visible works of creation, as a cause from its effects, and that, therefore, His existence can also be demonstrated.</p>
+            <p><strong>Secondly,</strong> I accept and acknowledge the external proofs of Revelation, that is, divine acts and especially miracles and prophecies as the surest signs of the divine origin of the Christian Religion, and I hold that these same proofs are well adapted to the understanding of all eras and all men, even of this time.</p>
+            <p><strong>Thirdly,</strong> I believe with equally firm faith that the Church, the guardian and teacher of the revealed word, was personally instituted by the real and historical Christ when He lived among us, and that the Church was built upon Peter, the prince of the apostolic hierarchy, and his successors for the duration of time.</p>
+            <p><strong>Fourthly,</strong> I sincerely hold that the doctrine of Faith was handed down to us from the Apostles through the orthodox Fathers in exactly the same meaning and always in the same purport (<span class="latin-term">in eodem dogmate, eodem sensu, eademque sententia</span>). Therefore, I entirely reject the heretical misrepresentation that dogmas evolve and change from one meaning to another different from the one which the Church previously held. I also condemn every error according to which, in place of the divine deposit which has been given to the Spouse of Christ to be carefully guarded by her, there is put a philosophical figment or product of a human conscience that has gradually been developed by human effort and will continue to develop indefinitely.</p>
+            <p><strong>Fifthly,</strong> I hold with certainty and sincerely confess that faith is not a blind sentiment of religion welling up from the depths of the subconscious under the impulse of the heart and the motion of a will trained to morality; but faith is a genuine assent of the intellect to truth received by hearing from an external source. By this assent, because of the authority of the supremely truthful God, we believe to be true that which has been revealed and attested to by a personal God, our Creator and Lord.</p>
+            <p>Furthermore, with due reverence, I submit and adhere with my whole heart to the condemnations, declarations, and all the prescripts contained in the encyclical <span class="italic">Pascendi</span> and in the decree <span class="italic">Lamentabili</span>, especially those concerning what is known as the history of dogmas. I also reject the error of those who say that the Faith held by the Church can contradict history, and that Catholic dogmas, in the sense in which they are now understood, are irreconcilable with a more realistic view of the origins of the Christian Religion. I also condemn and reject the opinion of those who say that a well-educated Christian assumes a dual personality—that of a believer and at the same time of a historian, as if it were permissible for a historian to hold things that contradict the Faith of the believer, or to establish premises which, provided there be no direct denial of dogmas, would lead to the conclusion that dogmas are either false or doubtful.</p>
+            <p>Likewise, I reject that method of judging and interpreting Sacred Scripture which, departing from the Tradition of the Church, the analogy of Faith, and the norms of the Apostolic See, embraces the misrepresentations of the Rationalists and with no prudence or restraint adopts textual criticism as the one and supreme norm. Furthermore, I reject the opinion of those who hold that a professor lecturing or writing on a historico-theological subject should first put aside any preconceived opinion about the supernatural origin of Catholic Tradition or about the divine promise of help to preserve all revealed truth forever; and that he should then interpret the writings of each of the Fathers solely by scientific principles, excluding all sacred authority.</p>
+            <p>Finally, I declare that I am completely opposed to the error of the Modernists who hold that there is nothing divine in sacred Tradition; or what is far worse, say that there is, but in a pantheistic sense, with the result that there would remain nothing but this plain simple fact—one to be put on a par with the ordinary facts of history—the fact, namely, that a group of men by their own labor, skill, and talent have continued through subsequent ages a school begun by Christ and His Apostles. I firmly hold, then, and shall hold to my dying breath the belief of the Fathers in the charism of Truth which certainly is, was, and always will be in the succession of the episcopacy from the Apostles. The purpose of this is, then, not that dogma may be tailored according to what seems better and more suited to the culture of each age; rather, that the absolute and immutable Truth preached by the Apostles from the beginning may never be believed to be different, may never be understood in any other way.</p>
+            <p>I promise that I shall keep all these articles faithfully, entirely, and sincerely, and guard them inviolate, in no way deviating from them in teaching or in any way in word or in writing. Thus I promise, thus I swear, so help me God, and these Holy Gospels of God."</p>
+          </div>
+        </div>
+      `,
+      decl1974: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs">
+          <div class="border-b border-gold/40 pb-3 mb-4">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Archbishop Marcel Lefebvre &bull; November 21, 1974</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">Doctrinal Principles of Catholic Tradition</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">Timeless profession of fidelity to Eternal Rome, the perennial Magisterium, and the Traditional Mass.</p>
+          </div>
+          <div class="space-y-3.5 text-justify">
+            <p>"We adhere with all our heart and with all our soul to Catholic Rome, Guardian of the Catholic Faith and of the traditions necessary to the maintenance of this faith, to the eternal Rome, mistress of wisdom and truth.</p>
+            <p>We refuse on the other hand, and have always refused, to follow the Rome of Neo-Modernist and Neo-Protestant tendencies which became clearly manifest during the Second Vatican Council, and after the Council, in all the reforms which issued from it.</p>
+            <p>All these reforms, indeed, have contributed and are still contributing to the destruction of the Church, to the ruin of the priesthood, to the abolition of the Sacrifice of the Mass and of the sacraments, to the disappearance of religious life, to a naturalist and Teilhardian teaching in universities, seminaries and catechetics; a teaching derived from Liberalism and Protestantism, many times condemned by the solemn Magisterium of the Church.</p>
+            <p>No authority, not even the highest in the hierarchy, can force us to abandon or diminish our Catholic Faith, so clearly expressed and professed by the Church's Magisterium for nineteen centuries.</p>
+            <p><em>'But though we,'</em> says St. Paul, <em>'or an angel from heaven preach a gospel to you besides that which we have preached to you, let him be anathema'</em> (Gal. 1:8).</p>
+            <p>Is it not this that the Holy Father is repeating to us today? And if we can discern a certain contradiction in his words and deeds, as well as in those of the dicasteries, well, we choose what was always taught and we turn a deaf ear to the novelties destroying the Church.</p>
+            <p>It is impossible to modify profoundly the <span class="latin-term">lex orandi</span> without modifying the <span class="latin-term">lex credendi</span>. To the <span class="italic">Novus Ordo Missae</span> correspond a new catechism, a new priesthood, new seminaries, a charismatic Pentecostal Church—all things opposed to orthodoxy and the perennial teaching of the Church.</p>
+            <p>This Reformation, born of Liberalism and Modernism, is poisoned through and through; it derives from heresy and ends in heresy, even if all its acts are not formally heretical. It is therefore impossible for any conscientious and faithful Catholic to espouse this Reformation or to submit to it in any way whatsoever.</p>
+            <p>The only attitude of faithfulness to the Church and Catholic doctrine, in view of our salvation, is a categorical refusal to accept this Reformation.</p>
+            <p>That is why, without any spirit of rebellion, bitterness or resentment, we pursue our work of forming priests, with the timeless Magisterium as our guide. We are persuaded that we can render no greater service to the Holy Catholic Church, to the Sovereign Pontiff and to posterity.</p>
+            <p>That is why we hold fast to all that has been believed and practised in the Faith, morals, liturgy, teaching of the catechism, formation of the priest and institution of the Church, by the Church of all time; to all these things as codified in those books which saw the light of day before the Modernist influence of the Council. This we shall do until such time that the true light of Tradition dissipates the darkness obscuring the sky of Eternal Rome."</p>
+          </div>
+        </div>
+      `,
+      theses24: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs space-y-5">
+          <div class="border-b border-gold/40 pb-3">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Sacred Congregation of Studies &bull; July 27, 1914 (Pope St. Pius X, Doctoris Angelici)</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">The 24 Thomistic Theses</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">The metaphysical armor of Scholastic realism against pantheism, Advaita monism, materialism, and Modernism.</p>
+          </div>
+
+          <div>
+            <h4 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider mb-2">I. Ontology (Theses I–VII)</h4>
+            <ol class="list-decimal pl-5 space-y-1.5 text-sm">
+              <li><strong>Act &amp; Potency:</strong> Potency and Act so divide being that whatever exists is either Pure Act (God) or necessarily composed of potency and act as primary intrinsic principles.</li>
+              <li><strong>Limitation of Act by Potency:</strong> Act, being perfection, is not limited except by potency, which is a capacity for perfection. Hence Pure Act is unique and infinite; finite acts are multiplied and limited by potency.</li>
+              <li><strong>Essence &amp; Existence:</strong> In the order of existence, God alone subsists as Pure Being (<span class="latin-term">Ipsum Esse Subsistens</span>). All creatures are really composed of Essence (<span class="italic">essentia</span>) and Existence (<span class="italic">esse</span>) as potency and act.</li>
+              <li><strong>Analogy of Being:</strong> Being is predicated of God and creatures neither univocally nor purely equivocally, but analogically—by proportionality and attribution.</li>
+              <li><strong>Substance &amp; Accidents:</strong> Every finite creature is further composed of a subsisting subject (substance) and secondary added perfections (accidents).</li>
+              <li><strong>Absolute &amp; Relative Accidents:</strong> Besides absolute accidents, there is also the relative accident of real relation toward another.</li>
+              <li><strong>Spiritual Creatures:</strong> A spiritual creature is wholly simple in its essence, yet retains a twofold composition: essence with existence, and substance with accidents.</li>
+            </ol>
+          </div>
+
+          <div>
+            <h4 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider mb-2">II. Cosmology (Theses VIII–XII)</h4>
+            <ol start="8" class="list-decimal pl-5 space-y-1.5 text-sm">
+              <li><strong>Hylomorphism:</strong> Corporeal creatures are composed in their very essence of potency (Prime Matter) and act (Substantial Form).</li>
+              <li><strong>Mutual Causality of Matter &amp; Form:</strong> Neither prime matter nor substantial form exists independently in itself; they are intrinsic principles of the one corporeal substance.</li>
+              <li><strong>Quantity &amp; Extension:</strong> Continuous extension (quantity) follows upon matter, whereas quality follows upon form; quantity is distinct from substance itself.</li>
+              <li><strong>Principle of Individuation:</strong> Matter signed by quantity (<span class="latin-term">materia quantitate signata</span>) is the principle of individuation within the same material species.</li>
+              <li><strong>Circumscriptive Place:</strong> By quantity a body is naturally located in one place circumscriptively.</li>
+            </ol>
+          </div>
+
+          <div>
+            <h4 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider mb-2">III. Psychology (Theses XIII–XXI)</h4>
+            <ol start="13" class="list-decimal pl-5 space-y-1.5 text-sm">
+              <li><strong>Living vs. Non-Living Bodies:</strong> Bodies are divided into living (possessing immanent self-motion) and non-living.</li>
+              <li><strong>Vegetative &amp; Sensitive Souls:</strong> Souls of plants and brutes depend intrinsically on matter and perish when the composite corrupts.</li>
+              <li><strong>Human Soul as Subsistent Form:</strong> The human soul subsists in itself, is immediately created by God when infused into a suitably disposed body, and is by nature incorruptible and immortal.</li>
+              <li><strong>Unicity of Substantial Form:</strong> This same rational soul is united to the body as its <strong>unique substantial form</strong> (<span class="latin-term">unica forma substantialis</span>), conferring being, corporeity, life, sensation, and intellect.</li>
+              <li><strong>Faculties of the Soul:</strong> Organic faculties (vegetative, sensitive) reside in the composite; inorganic faculties (intellect and will) reside in the soul alone.</li>
+              <li><strong>Immateriality &amp; Knowledge:</strong> Intellectuality follows immateriality; the proper proportionate object of the human intellect in this life is the quiddity abstracted from material things.</li>
+              <li><strong>Origin of Ideas:</strong> Human intellectual knowledge begins from the senses via the Agent Intellect (<span class="italic">intellectus agens</span>) abstracting intelligible species from phantasms.</li>
+              <li><strong>Direct Knowledge of Universals:</strong> Through intelligible species we directly know universals, indirectly singulars, and by analogy rise to spiritual realities.</li>
+              <li><strong>Free Will:</strong> The will follows the intellect and necessarily desires the ultimate good in general, yet freely chooses among finite particular goods.</li>
+            </ol>
+          </div>
+
+          <div>
+            <h4 class="font-cinzel text-sm font-bold text-crimson uppercase tracking-wider mb-2">IV. Theodicy (Theses XXII–XXIV)</h4>
+            <ol start="22" class="list-decimal pl-5 space-y-1.5 text-sm">
+              <li><strong>Demonstration of God's Existence:</strong> God's existence is not immediately evident to us nor demonstrated <span class="italic">a priori</span>, but proved <span class="italic">a posteriori</span> from created effects (The Five Ways).</li>
+              <li><strong>Divine Essence:</strong> The metaphysical essence of God consists in His Subsistent Being itself (<span class="latin-term">Ipsum Esse Subsistens</span>), from which flow all His infinite perfections.</li>
+              <li><strong>Creation &amp; Divine Concurrence:</strong> By the purity of His Being, God is infinitely distinct from all finite things (refuting pantheism); all creatures proceed from Him by creation <span class="italic">ex nihilo</span> and act only under His physical premotion and providence.</li>
+            </ol>
+          </div>
+        </div>
+      `,
+      horarium: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs space-y-4">
+          <div class="border-b border-gold/40 pb-3">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Traditional Sacerdotal Rule &bull; St. Ignatius &amp; St. John Eudes</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">Missionary Priest's Daily Horarium</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">Essential daily discipline to preserve contemplation amid solitary missionary labor.</p>
+          </div>
+          <div class="divide-y divide-stone-200 text-sm">
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">05:15 AM</span>
+              <span><strong>Rising &amp; Morning Offering:</strong> Pronounce the Holy Names of Jesus and Mary; Sign of the Cross; renew baptismal renunciation (<span class="italic">Abrenuntio tibi, Satana; Adhaereo tibi, Christe</span>).</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">05:45 AM</span>
+              <span><strong>Prime &amp; 30–45 Min. Mental Prayer:</strong> Ignatian meditation before the Tabernacle (Composition of Place, Memory, Intellect, Will, Colloquy).</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">06:30 AM</span>
+              <span><strong>Preparation, Holy Sacrifice of the Mass &amp; Thanksgiving:</strong> Traditional Roman Rite celebrated <span class="italic">digne, attente ac devote</span>, followed by 15 minutes of formal <span class="italic">Gratiarum Actio</span>.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">08:00 AM</span>
+              <span><strong>Terce &amp; Breakfast:</strong> Simple, temperate meal; correspondence and review of mission dispatches.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">09:00 AM</span>
+              <span><strong>Sacred Study (<span class="italic">Attende lectioni</span>, 1 Tim. 4:13):</strong> Dedicated study of St. Thomas (<span class="italic">Summa</span>), Moral Theology (St. Alphonsus, Slater, <span class="italic">The Casuist</span>), 1917 Canon Law, and sermon composition.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">11:45 AM</span>
+              <span><strong>Sext &amp; Ignatian Particular Examen:</strong> 15 minutes examining the predominant fault or priestly virtue resolved in annual retreat.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">12:30 PM</span>
+              <span><strong>Midday Meal, None &amp; Spiritual Reading:</strong> Brief rest (prudent in tropical Indian climate) followed by spiritual reading (<span class="italic">Imitation of Christ</span>, Fr. Garrigou-Lagrange, Lives of the Saints).</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">03:00 PM</span>
+              <span><strong>Apostolic &amp; Pastoral Ministry:</strong> Sick calls, catechism instruction for children and converts, family visits, marriage inquiries, chapel administration.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">06:00 PM</span>
+              <span><strong>Vespers, Holy Rosary &amp; Visit to the Blessed Sacrament:</strong> Interceding for the conversion of India, the Pope, and the restoration of Catholic Tradition.</span>
+            </div>
+            <div class="py-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+              <span class="font-sans font-bold text-crimson w-28 shrink-0">08:30 PM</span>
+              <span><strong>Compline, General Examen &amp; Anticipated Matins/Lauds:</strong> Examination of conscience, Act of Contrition, preparation of next morning's meditation points, and strict night silence.</span>
+            </div>
+          </div>
+        </div>
+      `
+    };
+
+    // =========================================================================
+    // COMPLETE 34 Q&A DATABASE ACROSS 6 DOMAINS
+    // =========================================================================
+    const QA_DATABASE = [
+      // ==================== DOMAIN I: THEOLOGY, ANTI-MODERNISM & SACRAMENTAL VALIDITY ====================
+      {
+        id: 'q1',
+        num: 1,
+        priority: true,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'Can traditional Catholics attend the Novus Ordo Missae?',
+        answerHtml: `
+          <p class="mb-3"><strong>No.</strong> Active participation in the 1969 <span class="italic">Novus Ordo Missae</span> is contrary to the integrity of the Catholic Faith and poses a grave, objective danger to the soul. As Cardinals Alfredo Ottaviani and Antonio Bacci warned Pope Paul VI in the 1969 <strong>Short Critical Study of the Novus Ordo Missae</strong>, the new rite <em>"represents, both as a whole and in its details, a striking departure from the Catholic theology of the Mass as it was formulated in Session XXII of the Council of Trent."</em></p>
+          <p class="mb-3"><strong>1. Why Active Participation Is Unlawful:</strong></p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Obscuration of the Propitiatory Sacrifice:</strong> In the Catechism of St. Pius X (Q. 159), the Mass is defined as the Sacrifice of the Body and Blood of Jesus Christ offered to God on the altar in memory and renewal of the Sacrifice of the Cross. The 1969 Missal replaced the traditional Offertory prayers (<span class="italic">Suscipe, Sancte Pater</span>; <span class="italic">Offerimus tibi</span>) with a Jewish table-blessing (<span class="italic">Berakah</span>), systematically shifting emphasis from an expiatory sacrifice to a communal memorial meal.</li>
+            <li><strong>Erosion of Real Presence &amp; Ministerial Priesthood:</strong> Turning the altar into a table facing the people (<span class="italic">versus populum</span>), reducing the priest to a "president of the assembly," replacing the Roman Canon with Eucharistic Prayer II, and introducing Communion in the hand and lay extraordinary ministers break the sacred law of <span class="latin-term">lex orandi, lex credendi</span> (as we pray, so we believe). As Archbishop Marcel Lefebvre taught in <span class="italic">Open Letter to Confused Catholics</span>, even when validly celebrated, the New Mass is poisoned by Protestant and ecumenical compromises and erodes the Faith of those who frequent it.</li>
+          </ul>
+          <p class="mb-3"><strong>2. Passive Physical Presence in Rare Family Obligations:</strong></p>
+          <p class="mb-3">Moral theology strictly distinguishes <strong>active participation</strong> (which is never lawful) from rare, <strong>merely passive physical presence</strong> (<span class="latin-term">praesentia mere materialis</span>). For a grave reason of family charity or civil duty—such as a parent's funeral, a sibling's wedding, or a close relative's bereavement—a traditional Catholic may be physically present in the church <em>only passively</em>: refraining from Holy Communion, liturgical responses, singing, or reading; ensuring no scandal is given; and quietly praying the Holy Rosary in reparation.</p>
+          <p><strong>3. Sanctifying Sunday When No Traditional Latin Mass Is Available:</strong> In remote Indian mission territories where a traditional priest can only visit once a month, the faithful do <strong>not</strong> attend the <span class="italic">Novus Ordo</span> to "fulfill" Sunday obligation. When a true Traditional Mass is morally inaccessible, the ecclesiastical precept of hearing Mass is suspended (<span class="latin-term">nemo ad impossibile tenetur</span>). The family sanctifies the Lord's Day at home by reading the Sunday Epistle, Gospel, and prayers from the 1962 Roman Missal, making a fervent Act of Spiritual Communion, and praying the family Rosary together.</p>
+        `,
+        sources: [
+          'Council of Trent, Session XXII, On the Sacrifice of the Mass (Dz. 938–956)',
+          'Cardinals Alfredo Ottaviani & Antonio Bacci, Short Critical Study of the Novus Ordo Missae (Sept. 1969)',
+          'Pope St. Pius V, Bull Quo Primum Tempore (1570); Catechism of Pope St. Pius X, Q. 159',
+          'Archbishop Marcel Lefebvre, Open Letter to Confused Catholics (chs. 3–5)'
+        ]
+      },
+      {
+        id: 'q2',
+        num: 2,
+        priority: true,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'Are Novus Ordo priests (ordained in the 1968 rite of Paul VI) validly ordained?',
+        answerHtml: `
+          <p class="mb-3">To judge the validity of any sacrament, Scholastic sacramental theology examines three essential elements: <strong>Matter, Form, and the Minister's Intention</strong> to do what the Church does (St. Thomas Aquinas, <span class="italic">ST</span> III, q. 60, a. 8; q. 64, a. 8; Pope Leo XIII, <span class="italic">Apostolicae Curae</span>, 1896). Applied to the revised 1968 Rite of Ordination promulgated by Pope Paul VI (<span class="italic">Pontificalis Romani</span>), this analysis reveals serious grounds for a <strong>positive and prudent doubt (<span class="latin-term">dubium positivum et prudens</span>)</strong>.</p>
+          <p class="mb-3"><strong>1. Concrete Alterations in the 1968 Rite:</strong></p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Changes to the Essential Form of Priesthood:</strong> Pope Pius XII definitively fixed the essential Latin form of priestly ordination in <span class="italic">Sacramentum Ordinis</span> (1947, Dz. 2301). In 1968, the Latin particle <span class="italic">"ut"</span> (expressing the causal purpose of the grace conferring priestly dignity) was omitted, and vernacular translations frequently weakened the sacrificial terminology even further.</li>
+            <li><strong>Suppression of Explanatory Sacrificial Prayers &amp; Rites:</strong> Almost all traditional prayers, the anointing of hands with explicit reference to consecrating the Host, and the handing over of the chalice and paten with the unequivocal words <em>"Receive the power to offer Sacrifice to God and to celebrate Masses, both for the living and for the dead"</em> were either deleted, made optional, or altered to ecumenical "presidential" formulas (such as <em>"present the offering of the holy people"</em>).</li>
+            <li><strong>Changes in Episcopal Consecration (1968):</strong> The traditional Roman Preface of Episcopal Consecration was replaced with a newly fabricated formula from Hippolytus (<span class="italic">Spiritum principalem</span>), which in classical theology is ambiguous regarding the fullness of the High Priesthood—creating compounding doubts over successive generations of ordaining bishops.</li>
+            <li><strong>Defect of Intention Among Modernist Prelates:</strong> As Leo XIII taught in <span class="italic">Apostolicae Curae</span>, when a rite is systematically stripped of sacrificial meaning, it fosters a defective internal intention. A modernist bishop who rejects the propitiatory Sacrifice of the Mass and intends only to appoint a "presider of the assembly" risks failing to intend what the Catholic Church intends.</li>
+          </ul>
+          <p class="mb-3"><strong>2. The Classical Tutiorist Solution (<span class="latin-term">Sub Conditione</span>):</strong></p>
+          <p>Without rashly usurping the authority of a future Catholic Pope to issue a universal dogmatic declaration of nullity on every 1968 ordination, moral theology strictly forbids acting on a merely probable opinion when the validity of a sacrament is at stake (Pope Innocent XI, Condemned Prop. 1, Dz. 1151). Therefore, applying <strong>1917 CIC Canon 732 §2</strong>, traditional bishops prudently confer <strong>conditional ordination (<span class="latin-term">sub conditione</span>)</strong> upon priests ordained in the 1968 rite who embrace integral Catholic Tradition, ensuring absolute moral certainty for the Holy Sacrifice and the absolution of souls. Likewise, the faithful should avoid seeking sacraments from priests whose ordination is subject to this grave doubt whenever certainly valid traditional priests are available.</p>
+        `,
+        sources: [
+          'Pope Pius XII, Apostolic Constitution Sacramentum Ordinis (Nov. 30, 1947, Dz. 2301)',
+          'Pope Leo XIII, Bull Apostolicae Curae on Anglican Ordinations (1896, Dz. 1963–1966)',
+          'Pope Innocent XI, Decree of the Holy Office, Condemned Prop. 1 (1679, Dz. 1151)',
+          'St. Thomas Aquinas, Summa Theologiae III, q. 60, a. 8 & q. 64, a. 8',
+          '1917 Code of Canon Law, Canon 732 §2 (Conditional Repetition of Character Sacraments)'
+        ]
+      },
+      {
+        id: 'q3',
+        num: 3,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'How does a missionary priest apply St. Pius X’s Pascendi and the 1910 Oath Against Modernism today?',
+        answerHtml: `
+          <p class="mb-3">Pope St. Pius X diagnosed Modernism as <strong>"the synthesis of all heresies"</strong> (<span class="italic">Pascendi Dominici Gregis</span>, 1907) because it does not merely attack one dogma, but lays the axe to the very root of supernatural Revelation. Although St. Pius X drove Modernism underground, it re-emerged openly at Vatican II, and the 1910 Oath Against Modernism was quietly abolished in 1967.</p>
+          <p class="mb-3">In daily missionary preaching, catechesis, and clerical vigilance, the priest applies the five bedrock affirmations of the 1910 Oath:</p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Refute Agnosticism via the <span class="latin-term">Praeambula Fidei</span>:</strong> Teach clearly that human reason can prove God's existence with certainty from visible creation (Rom. 1:20).</li>
+            <li><strong>Uphold External Motives of Credibility:</strong> Defend the historical reality of Christ's miracles, prophecies, and bodily Resurrection against rationalist historical-critical exegesis (<span class="italic">Formgeschichte</span>).</li>
+            <li><strong>Defend the Divine Foundation of the Church:</strong> Proclaim that the historical Jesus Christ personally instituted the hierarchical Church upon St. Peter, refuting the modernist myth of an evolving "community consciousness."</li>
+            <li><strong>Guard the Immutability of Dogma:</strong> Insist that defined dogmas never change meaning (<span class="latin-term">in eodem dogmate, eodem sensu, eademque sententia</span>), rejecting evolutionary relativism (<span class="italic">Lamentabili</span>, Prop. 58).</li>
+            <li><strong>Expose "Vital Immanence":</strong> Reject the claim that faith is a blind subconscious feeling or subjective "experience." Supernatural faith is a true assent of the <strong>intellect</strong> (<span class="latin-term">fides ex auditu</span>) to external truth revealed by God Who can neither deceive nor be deceived.</li>
+          </ul>
+        `,
+        sources: [
+          'Pope St. Pius X, Encyclical Pascendi Dominici Gregis (1907, Dz. 2071–2109)',
+          'Pope St. Pius X, Decree Lamentabili Sane Exitu (1907, Dz. 2001–2065)',
+          'Pope St. Pius X, Motu Proprio Sacrorum Antistitum (Oath Against Modernism, Sept. 1, 1910)',
+          'First Vatican Council, Dogmatic Constitution Dei Filius (1870, Dz. 1785–1799)'
+        ]
+      },
+      {
+        id: 'q4',
+        num: 4,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'How did Fr. Reginald Garrigou-Lagrange, O.P., refute Maurice Blondel and Henri de Lubac’s "New Theology"?',
+        answerHtml: `
+          <p class="mb-3">In his landmark 1946 <span class="italic">Angelicum</span> essay, <em>"La nouvelle théologie, où va-t-elle?"</em> ("Where is the New Theology Leading Us?"), Fr. Reginald Garrigou-Lagrange, O.P., answered unflinchingly: <strong>"Straight back to Modernism."</strong> He exposed two lethal errors at the heart of the movement led by Maurice Blondel, Henri de Lubac, and Henri Bouillard:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Corruption of the Definition of Truth (Blondel &amp; Bouillard):</strong> Classical Scholastic realism defines truth as <span class="latin-term">adaequatio rei et intellectus</span>—the conformity of the intellect to objective reality (St. Thomas, <span class="italic">De Veritate</span>, q. 1, a. 1). Maurice Blondel dismissed this as "chimerical" and replaced it with <span class="latin-term">adaequatio realis mentis et vitae</span> (conformity of mind with evolving human life/action). Fr. Bouillard drew the logical heresy: <em>"A theology that is not current [evolving] is a false theology."</em> Garrigou-Lagrange demonstrated that an unchanging truth cannot unite two essentially mutable terms—doing so is like trying to <em>"staple the waves of the sea together"</em>—and destroys immutable dogmas such as Transubstantiation.</li>
+            <li><strong>2. Collapse of Nature and Grace (Henri de Lubac’s <span class="italic">Surnaturel</span>):</strong> De Lubac argued that human nature possesses an unconditional, intrinsic natural exigency for the Beatific Vision, rejecting the Scholastic concept of "pure nature." Garrigou-Lagrange proved that if the supernatural end is owed to human nature, <strong>grace ceases to be gratuitous</strong> (condemned by Pope Pius XII in <span class="italic">Humani Generis</span>, §26). Worse still, collapsing grace into nature logically generates Karl Rahner’s "anonymous Christianity" and the fatal delusion that non-Christian religions naturally carry supernatural salvation.</li>
+          </ul>
+        `,
+        sources: [
+          'Fr. Reginald Garrigou-Lagrange, O.P., "La nouvelle théologie, où va-t-elle?", Angelicum 23 (1946), pp. 126–145',
+          'Pope Pius XII, Encyclical Humani Generis (1950, §§25–34, Dz. 2318–2325)',
+          'St. Thomas Aquinas, Quaestiones Disputatae de Veritate q. 1, a. 1 & Summa Theologiae I-II, q. 110, a. 1',
+          'Holy Office Decree of Dec. 1, 1924 (Condemning the Blondelian Definition of Truth)'
+        ]
+      },
+      {
+        id: 'q5',
+        num: 5,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'What is the difference between immutable Catholic Tradition and modernist "living tradition" or "subsistit in" ecclesiology?',
+        answerHtml: `
+          <p class="mb-3">The word <span class="latin-term">Traditio</span> derives from the Latin <span class="latin-term">tradere</span> ("to hand down"). As Cardinal Louis Billot, S.J., demonstrated in <span class="italic">De Immutabilitate Traditionis</span> (1929), Sacred Tradition is the faithful, unchanged transmission of the Deposit of Faith completed at the death of the last Apostle.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>True Living Tradition vs. Modernist Evolutionary Tradition:</strong> Neo-modernists invoke "living tradition" to justify mutations in dogma and liturgy. In true Catholic theology, Tradition is <em>objectively immutable</em> in its substance, yet <em>subjectively living</em> because Catholics of every century live by it in grace, deepen their adherence to it, and apply its eternal principles to condemn new heresies. Any doctrinal progress is strictly <strong>homogeneous development</strong>—clarifying implicit truths in the exact same sense (<span class="latin-term">in eodem dogmate, eodem sensu, eademque sententia</span>, St. Vincent of Lerins).</li>
+            <li><strong>Why <span class="latin-term">Est</span> Must Never Be Replaced by <span class="latin-term">Subsistit in</span>:</strong> Pope Pius XII infallibly taught in <span class="italic">Mystici Corporis Christi</span> (1943) that the Mystical Body of Christ <strong>is</strong> (<span class="latin-term">est</span>) the Roman Catholic Church, exclusively and identically. By changing <span class="latin-term">est</span> to <span class="latin-term">subsistit in</span> (<span class="italic">Lumen Gentium</span> §8), conciliar ecclesiology implied that the "Church of Christ" extends beyond the visible boundaries of the Catholic Church into heretical and schismatic sects, treating separated communities <em>as communities</em> as "means of salvation." A missionary priest must reject this novelty and uphold Vatican I’s definition of the one, visible, hierarchical Church united in Faith, Sacraments, and Government under Peter.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Vincent of Lerins, Commonitorium, Chapter 23',
+          'Cardinal Louis Billot, S.J., De Immutabilitate Traditionis Contra Modernam Haeresim Evolutionismi (1929)',
+          'Pope Pius XII, Encyclical Mystici Corporis Christi (1943, §§13, 22, Dz. 2286–2290)',
+          'First Vatican Council, Pastor Aeternus (1870, Dz. 1821–1836) & Dei Filius (Dz. 1800)'
+        ]
+      },
+      {
+        id: 'q6',
+        num: 6,
+        category: 'theology',
+        categoryLabel: 'I. Theology, Anti-Modernism & Validity',
+        question: 'How must a missionary priest explain "Extra Ecclesiam Nulla Salus" without falling into either indifferentism or Feeneyite rigorism?',
+        answerHtml: `
+          <p class="mb-3">In a mission land like India, preaching <strong><span class="latin-term">Extra Ecclesiam nulla salus</span></strong> ("Outside the Church there is no salvation") requires exact theological precision, steering between two condemned extremes: <strong>Conciliar Indifferentism</strong> (which claims all religions save) and <strong>Feeneyite Rigorism</strong> (which denies Baptism of Desire and Blood).</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Absolute Dogma:</strong> Defined solemnly by the Fourth Lateran Council (1215), Pope Boniface VIII (<span class="italic">Unam Sanctam</span>), and the Council of Florence (1442, Dz. 714): no one can be saved outside the Catholic Church, because Jesus Christ is the sole Mediator (Acts 4:12) and the Catholic Church is His sole Mystical Body.</li>
+            <li><strong>2. Invincible Ignorance &amp; <span class="latin-term">Votum Ecclesiae</span>:</strong> As Pope Pius IX taught in <span class="italic">Singulari Quadam</span> (1854) and <span class="italic">Quanto Conficiamur Moerore</span> (1863), God does not condemn a man solely for truly <strong>invincible ignorance</strong> of the true religion. If an unbaptized person in invincible ignorance cooperates with actual grace, observes the natural law, and elicits an act of supernatural faith (believing at least that God exists and is a Rewarder, Heb. 11:6) and perfect contrition/charity—which necessarily contains an <em>implicit desire</em> (<span class="latin-term">votum Ecclesiae</span>) to enter the Church—God can save him <strong>through the invisible grace of the Catholic Church</strong>.</li>
+            <li><strong>3. Never Saved <em>By</em> False Religions:</strong> As Archbishop Lefebvre explained, such rare souls are saved <em>in spite of</em> their false religion, never <em>by</em> it. Hinduism, Islam, and Protestantism are objectively obstacles to salvation. Deprived of the Sacraments and revealed truth, non-Catholics remain in grave peril of damnation (<span class="italic">Mystici Corporis</span>, Dz. 2290); hence the missionary’s urgent obligation to fulfill Christ's command: <em>"Go, teach all nations, baptizing them"</em> (Mt. 28:19).</li>
+          </ul>
+        `,
+        sources: [
+          'Council of Florence, Bull Cantate Domino (1442, Dz. 714)',
+          'Pope Pius IX, Allocution Singulari Quadam (1854, Dz. 1647) & Encyclical Quanto Conficiamur Moerore (1863, Dz. 1677)',
+          'Pope Pius XII, Encyclical Mystici Corporis Christi (1943, Dz. 2290)',
+          'Supreme Sacred Congregation of the Holy Office, Letter Suprema Haec Sacra (Aug. 8, 1949, Dz. 2326)'
+        ]
+      },
+
+      // ==================== DOMAIN II: SCHOLASTIC PHILOSOPHY & INDIA MISSIONARY APOLOGETICS ====================
+      {
+        id: 'q7',
+        num: 7,
+        priority: true,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'Can Catholics wish their Hindu neighbors "Happy Diwali" or participate in Hindu festivals?',
+        answerHtml: `
+          <p class="mb-3">This is one of the most frequent practical questions posed to a missionary priest in India. To answer it faithfully, the priest must apply Thomistic theology on the First Commandment, <span class="latin-term">communicatio in sacris</span>, and scandal, while maintaining Christian charity and civil peace.</p>
+          <p class="mb-3"><strong>1. What Is Strictly Forbidden (Grave Sin Against Faith and Religion):</strong></p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Active Religious Participation (1917 CIC Can. 1258 §1):</strong> Diwali (<span class="italic">Deepavali</span>) is not a neutral civic holiday; it is intrinsically a Hindu religious festival honoring pagan deities (notably Lakshmi, Ganesh, or Krishna's victory over Narakasura). Therefore, a Catholic may <strong>never</strong> light oil lamps (<span class="italic">diyas</span>) in honor of Hindu deities, participate in <span class="italic">Lakshmi Puja</span>, receive <span class="italic">tilak/kumkum</span> as a religious blessing, or consume <span class="italic">prasad</span> explicitly offered to idols as a cultic act (1 Cor. 10:20–21; <span class="italic">ST</span> I-II, q. 103, a. 4).</li>
+            <li><strong>Endorsing False Worship or Causing Scandal:</strong> Wishing a neighbor "Happy Diwali" in a manner that explicitly invokes pagan blessings (e.g., "May Goddess Lakshmi bless your home") or implies that Hinduism is a valid, equal path to God violates the First Commandment and causes the grave scandal of religious indifferentism (Pope Pius XI, <span class="italic">Mortalium Animos</span>).</li>
+          </ul>
+          <p class="mb-3"><strong>2. How to Practice Christian Charity Without Compromising the Faith:</strong></p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Verbal Greetings:</strong> Because "Happy Diwali" explicitly celebrates a pagan religious feast, traditional Catholics are wisely instructed to avoid the formula itself and instead offer warm, purely natural goodwill to their Hindu neighbors—for example: <em>"Wishing you and your family good health, peace, and prosperity"</em> or <em>"Warm wishes to your family during these holidays."</em> This avoids both religious syncretism and unnecessary rudeness.</li>
+            <li><strong>Receiving Sweets from Neighbors (1 Cor. 10:27–28):</strong> Following St. Paul's exact rule in 1 Corinthians 10, if a Hindu neighbor brings ordinary commercial sweets (e.g., laddoos or barfi) as a gesture of neighborly friendship without declaring them offered to an idol, a Catholic may graciously accept them with a word of thanks to preserve neighborly charity and avoid needless hostility. However, if the neighbor explicitly states, <em>"This is prasad offered in puja to Lakshmi,"</em> the Catholic must politely decline out of reverence for the One True God, explaining gently that his Christian conscience forbids eating food consecrated to other deities.</li>
+          </ul>
+          <p><strong>Pastoral Principle:</strong> Teach the faithful to combine <strong>uncompromising fidelity to Christ the King</strong> with genuine, courteous charity toward non-Christian neighbors, so that their respectful firmness awakens curiosity about the True Faith rather than bitter resentment.</p>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 10, a. 11 & I-II, q. 103, a. 4',
+          '1917 Code of Canon Law, Canons 1258 §1–2 & 2316 (Prohibition of Communicatio in Sacris)',
+          'Sacred Scripture, 1 Corinthians 10:20–28 (On Meats Offered to Idols)',
+          'Pope Pius XI, Encyclical Mortalium Animos (1928)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. I (On Participation in Sacred Rites); The Casuist Vol. V, Case V'
+        ]
+      },
+      {
+        id: 'q8',
+        num: 8,
+        priority: true,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How should traditional Catholic priests and faithful react to persecutions of Christians by Hindus and Muslims in India?',
+        answerHtml: `
+          <p class="mb-3">When anti-Christian hostility, mob attacks on chapels, false anti-conversion accusations, or social boycotts strike Indian missions, the priest must guide his flock according to four unshakeable Thomistic and Gospel pillars:</p>
+          <ul class="list-disc pl-5 space-y-2.5 mb-3">
+            <li><strong>1. Supernatural Fortitude &amp; Readiness for Martyrdom (<span class="italic">ST</span> II-II, qq. 123–124):</strong> Our Lord foretold: <em>"If they have persecuted Me, they will also persecute you"</em> (Jn. 15:20). Priests and faithful must never apostatize, deny Christ, conceal the Cross out of human respect, or adopt syncretistic compromises ("inculturation") to purchase worldly peace. Martyrdom is the supreme act of fortitude and charity—the very seed that watered Indian soil through St. Thomas the Apostle, St. John de Britto, and Blessed Devasahayam Pillai.</li>
+            <li><strong>2. Supernatural Charity Toward Persecutors — Zero Hatred or Vengeance (<span class="italic">ST</span> II-II, q. 25, aa. 8–9):</strong> Following Christ's explicit command (Mt. 5:44), Catholics must reject all communal hatred, bitterness, or unjust retaliation against Hindus or Muslims. Every missionary chapel should offer regular prayers, penances, and Holy Masses for the conversion and salvation of persecutors.</li>
+            <li><strong>3. Lawful Self-Defense &amp; Prudent Legal Recourse (<span class="italic">ST</span> II-II, q. 64, a. 7):</strong> Under the Thomistic Principle of Double Effect, lay faithful have both the natural right and moral duty to defend their own lives, their families, and their sacred chapels against unjust physical aggression, using strictly <strong>proportionate force</strong> (<span class="latin-term">moderamen inculpatae tutelae</span>), intending only defense and never malice or murder. <strong>Clerics</strong>, however, are forbidden by Canon Law to bear arms (<span class="italic">1917 CIC Can. 138</span>; Slater Vol. II) except in extreme, unforeseen peril of life. Priests should prudently document incidents, appeal to lawful civil authorities and constitutional rights—just as St. Paul invoked his Roman citizenship (Acts 22:25)—and avoid reckless, imprudent provocations.</li>
+            <li><strong>4. Pastoral Presence vs. Prudent Relocation (<span class="italic">ST</span> II-II, q. 185, a. 5):</strong> St. Thomas distinguishes two cases for a shepherd under persecution: if the flock urgently requires his ministry to persevere in Faith and receive the sacraments, the good shepherd <strong>must remain</strong> even at the risk of his life (Jn. 10:11). If, however, the persecution is directed solely against the priest personally and his remaining would bring ruin upon the faithful without spiritual benefit, he may prudently withdraw temporarily or minister discreetly as in the Roman catacombs (Mt. 10:23).</li>
+          </ul>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 25, aa. 8–9 (Charity Toward Enemies) & q. 64, a. 7 (Lawful Self-Defense)',
+          'St. Thomas Aquinas, Summa Theologiae II-II, qq. 123–124 (Fortitude & Martyrdom) & q. 185, a. 5 (Duty of Pastors in Persecution)',
+          '1917 Code of Canon Law, Canon 138 (Clerics Forbidden to Bear Arms)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Duties of Clerics, Case 7: Warlike Missionaries)',
+          'Pope Leo XIII, Encyclical Sapientiae Christianae (1890, On the Chief Duties of Christians as Citizens)'
+        ]
+      },
+      {
+        id: 'q9',
+        num: 9,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How do the 24 Thomistic Theses refute Hindu Advaita Vedanta monism and pantheism?',
+        answerHtml: `
+          <p class="mb-3">Hindu <strong>Advaita Vedanta</strong> (Shankara's strict non-dualism) teaches that ultimate reality is an impersonal, undifferentiated One (<span class="italic">Nirguna Brahman</span>), that the visible universe of distinct creatures is mere illusion (<span class="italic">Maya</span>), and that the individual soul (<span class="italic">Atman</span>) is ontologically identical with <span class="italic">Brahman</span> (<span class="italic">Aham Brahmasmi</span>). The <strong>24 Thomistic Theses</strong> (1914) dismantle this monism with surgical precision:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Act and Potency (Theses I–II):</strong> Everything that undergoes change, growth, ignorance, or suffering is necessarily composed of <em>Potency and Act</em>. God alone is Pure Act (<span class="latin-term">Actus Purus</span>), infinitely immutable and perfect. Because finite creatures manifestly change and possess limited perfection, they cannot be identical with the infinite, immutable God.</li>
+            <li><strong>2. The Real Distinction of Essence and Existence (Thesis III):</strong> In God alone are Essence (<span class="italic">essentia</span>) and Existence (<span class="italic">esse</span>) identical: God is Subsistent Being itself (<span class="latin-term">Ipsum Esse Subsistens</span>, <span class="italic">ST</span> I, q. 3, a. 4). In every creature, essence (what it is) is really distinct from existence (that it is), which it receives from God by <strong>creation <span class="latin-term">ex nihilo</span></strong> (<span class="italic">ST</span> I, q. 44, a. 1)—not by pantheistic emanation.</li>
+            <li><strong>3. Analogy of Being (Thesis IV):</strong> Being is not predicated univocally of God and creatures (which leads to monism), nor equivocally (which leads to agnosticism), but <em>analogically</em>. Thus, creatures possess real, distinct, participated existence—never illusory <span class="italic">Maya</span>—and the human soul retains its real, eternal personal subsistence in union with, never absorption into, God.</li>
+          </ul>
+        `,
+        sources: [
+          'Sacred Congregation of Studies, 24 Thomistic Theses (July 27, 1914, Theses I–IV, XXII–XXIV)',
+          'St. Thomas Aquinas, De Ente et Essentia ch. 4; Summa Theologiae I, q. 3, a. 4 & q. 44, a. 1; Summa Contra Gentiles I, cc. 22–26',
+          'Fr. Reginald Garrigou-Lagrange, O.P., Reality: A Synthesis of Thomistic Thought (chs. 4–7) & God: His Existence and His Nature (Vols. I–II)',
+          'Pope St. Pius X, Motu Proprio Doctoris Angelici (June 29, 1914); Vatican I, Dei Filius Can. 1–4 (Dz. 1801–1804)'
+        ]
+      },
+      {
+        id: 'q10',
+        num: 10,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How does Scholastic philosophy refute the doctrine of Reincarnation (Samsara) and Karma?',
+        answerHtml: `
+          <p class="mb-3">Belief in <strong>reincarnation (<span class="italic">samsara</span>)</strong> and mechanical <strong><span class="italic">karma</span></strong> is the single greatest philosophical barrier to preaching the Cross and Redemption in India. Scholastic psychology (Hylomorphism) proves that reincarnation is metaphysically impossible:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Soul Is the Unique Substantial Form of Its Own Body (Theses XV–XVI):</strong> Reincarnation relies on a false Platonic dualism that imagines the soul as a ghostly passenger temporarily inhabiting a body like a driver in a car, able to migrate into another human or animal body. St. Thomas Aquinas (<span class="italic">ST</span> I, q. 76, aa. 1–4; <span class="italic">SCG</span> II, cc. 56–58) and the dogmatic Council of Vienne (1312, Dz. 481) teach that the rational soul is the <strong>unique substantial form of the human body</strong> (<span class="latin-term">unica forma substantialis corporis</span>).</li>
+            <li><strong>2. Individuation by Signate Matter (Thesis XI):</strong> Every human soul is created directly out of nothing by God at conception and is transcendentally proportioned to <em>this</em> specific human body (<span class="latin-term">materia signata quantitate</span>). A rational human soul cannot inform the body of a cow, insect, or another human individual without destroying personal identity.</li>
+            <li><strong>3. Moral &amp; Theological Refutation of Karma:</strong> Karma is an impersonal, merciless law of cosmic determinism that denies both Divine Mercy and genuine forgiveness of sins, blaming the sick, the poor, and the disabled for forgotten sins of imaginary past lives. Against this fatalism, Catholic Revelation proclaims: <em>"It is appointed unto men once to die, and after this the judgment"</em> (Heb. 9:27), and offers the infinite redemptive mercy of the Precious Blood of Christ.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Contra Gentiles II, cc. 56–58, 83 & Summa Theologiae I, q. 76, aa. 1–4',
+          'Council of Vienne (1312, Dz. 481, Defining the Rational Soul as Per Se and Essentially the Form of the Body)',
+          'Sacred Congregation of Studies, 24 Thomistic Theses (1914, Theses XI, XV–XVI)',
+          'Fr. Reginald Garrigou-Lagrange, O.P., Life Everlasting and the Immensity of the Soul (chs. 1–3); Hebrews 9:27'
+        ]
+      },
+      {
+        id: 'q11',
+        num: 11,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How should a priest refute the "Indian Rite Mass" and liturgical inculturation (NBCLC / Amalorpavadass)?',
+        answerHtml: `
+          <p class="mb-3">Following Vatican II (<span class="italic">Sacrosanctum Concilium</span> §§37–40 and <span class="italic">Nostra Aetate</span> §2), progressive liturgists in India led by Fr. D. S. Amalorpavadass at the National Biblical, Catechetical and Liturgical Centre (NBCLC) in Bangalore promoted the <strong>"Indian Rite Mass"</strong> and Ashram movement, incorporating the Vedic mantra <strong>OM</strong>, Brahminical purification rites (<span class="italic">suddhi</span>), <span class="italic">arati</span> lamp-waving, squatting around low tables, calling Communion <span class="italic">prasada</span>, and reading the Upanishads or Bhagavad Gita in the Liturgy.</p>
+          <p class="mb-3"><strong>Scholastic &amp; Traditionalist Refutation:</strong></p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>Subversion of <span class="latin-term">Lex Orandi, Lex Credendi</span>:</strong> External liturgical rites are never empty "cultural clothing"; they are formal professions of faith. Because the syllable <span class="italic">OM</span> signifies the impersonal pantheistic <span class="italic">Brahman</span> and <span class="italic">arati/prasada</span> belong to Hindu temple idolatry, importing them into Catholic worship constitutes grave syncretism and <span class="latin-term">communicatio in sacris</span> (<span class="italic">ST</span> I-II, q. 103, a. 4; 1917 CIC Can. 1258).</li>
+            <li><strong>Blondelian Immanentism:</strong> Amalorpavadass's claim that Catholic dogmas and the Roman Rite are mere "Western cultural garments" to be discarded in favor of Hindu religious consciousness directly reproduces the Modernist immanentism condemned in <span class="italic">Pascendi</span> §§14, 18.</li>
+            <li><strong>True Missionary Adaptation:</strong> As Pope Pius XII taught in <span class="italic">Mediator Dei</span> (1947), the Church purifies and elevates whatever is naturally good in human culture (language for preaching, local architecture, modest dress), while strictly forbidding any borrowing from pagan religious cults. India was evangelized by St. Thomas the Apostle and St. Francis Xavier through pure Catholic liturgy, not paganized rites.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae I-II, q. 103, a. 4; 1917 Code of Canon Law, Canon 1258',
+          'Pope Pius XII, Encyclical Mediator Dei (1947, §§58–66); Pope St. Pius X, Pascendi §§14, 18',
+          'Prof. Dr. J. P. M. van der Ploeg, O.P., The Indian Rite Mass: An Example of Inter-Religious Syncretism (1980)',
+          'Victor Kulanday, The Paganization of the Church in India (Madras: Catholic Association of India, 1988)'
+        ]
+      },
+      {
+        id: 'q12',
+        num: 12,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How does a missionary priest preach the Social Kingship of Christ (Quas Primas) in a secular, Hindu-majority nation like India?',
+        answerHtml: `
+          <p class="mb-3">In <span class="italic">Quas Primas</span> (1925), Pope Pius XI defined that Our Lord Jesus Christ is King not only of individual hearts, but of families, societies, and civil states, condemning <strong>laicism</strong> (the separation of civil society from God) as "the plague of our age." In a pluralistic, Hindu-majority country like India, the priest must clearly distinguish the <strong>Thesis</strong> from the <strong>Hypothesis</strong>:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>The Thesis (Objective Principle):</strong> By divine and natural law, every nation owes public worship to the One True God through the Catholic Church (Pope Leo XIII, <span class="italic">Immortale Dei</span>). Error has no objective right to exist or propagate; thus a Catholic may never praise religious indifferentism or secularism as an ideal good (<span class="italic">Syllabus of Errors</span>, Props. 55, 77–80).</li>
+            <li><strong>The Hypothesis (Prudent Pastoral Application):</strong> Where Catholics are a small minority under a non-Catholic civil government, the Church recognizes that the civil state may practically tolerate non-Catholic worship to avoid greater evils or civil strife (<span class="italic">Libertas</span>, Leo XIII). Catholics live as loyal, law-abiding citizens in all legitimate temporal matters while defending the natural law and seeking civil freedom to worship and evangelize peacefully.</li>
+            <li><strong>Building Christendom From Below:</strong> Following Fr. Denis Fahey’s programme, the missionary establishes Christ's Kingship concretely by enthroning the Sacred Heart in every Catholic home, forming indissoluble Catholic families, building traditional schools, and preaching the integral Gospel without apology.</li>
+          </ul>
+        `,
+        sources: [
+          'Pope Pius XI, Encyclical Quas Primas on the Kingship of Christ (Dec. 11, 1925)',
+          'Pope Leo XIII, Encyclicals Immortale Dei (1885) & Libertas Praestantissimum (1888)',
+          'Pope Pius IX, Syllabus of Errors (1864, Condemned Props. 55, 77–80)',
+          'St. Thomas Aquinas, De Regno (On Kingship) Book I, cc. 14–15',
+          'Fr. Denis Fahey, C.S.Sp., The Kingship of Christ According to the Principles of St. Thomas Aquinas (1931)'
+        ]
+      },
+      {
+        id: 'q13',
+        num: 13,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'How should a priest instruct and receive adult converts from Hinduism, Islam, and Protestantism in India?',
+        answerHtml: `
+          <p class="mb-3">Receiving an adult convert into the Catholic Church demands thorough instruction, testing of supernatural motives, and strict canonical care so that the neophyte can withstand intense family and social pressures in India.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Motives of Credibility &amp; Explicit Faith (<span class="latin-term">Necessitate Medii et Praecepti</span>):</strong> Before Baptism or reception, instruct the candidate in the rational motives of credibility (miracles, prophecies, and the divine marks of the Church, Vatican I, <span class="italic">Dei Filius</span> ch. 3). As a strict necessity of means, the convert must explicitly believe that God exists, is a Rewarder (Heb. 11:6), the Most Holy Trinity, and the Incarnation and Redemption (<span class="italic">ST</span> II-II, q. 2, aa. 7–8). By precept, he must know the Creed, Ten Commandments, Precepts of the Church, Seven Sacraments, and basic prayers.</li>
+            <li><strong>2. Renunciation of Prior Errors &amp; Moral Impediments:</strong> Verify that the convert genuinely renounces all pagan idolatry, astrology/superstition, caste-hatred, or heretical sects, and examine his marital status (resolving prior natural bonds or applying the Pauline Privilege under 1917 CIC Can. 1120 if necessary).</li>
+            <li><strong>3. Baptismal Procedure (1917 CIC Canons 752–755):</strong>
+              <ul class="list-circle pl-5 mt-1 space-y-1">
+                <li><strong>From Hinduism or Islam (Unbaptized):</strong> Administer <strong>absolute Baptism</strong> using the full <span class="italic">Ordo Baptismi Adultorum</span> of the Roman Ritual (no prior confession, since Baptism remits all original and actual sin).</li>
+                <li><strong>From Protestantism:</strong> Diligently investigate the matter, form, and intention of their prior baptism. Because modern Protestant baptisms are frequently doubtful, administer <strong>conditional Baptism</strong> privately (<span class="italic">"Si non es baptizatus..."</span>, Can. 732 §2) after the public Abjuration of Heresy and Profession of Faith, followed by an integral confession of post-baptismal mortal sins with conditional absolution.</li>
+              </ul>
+            </li>
+          </ul>
+        `,
+        sources: [
+          'First Vatican Council, Dei Filius ch. 3 (Dz. 1790–1794); St. Thomas Aquinas, ST II-II, q. 2, aa. 7–8',
+          '1917 Code of Canon Law, Canons 732 §2, 752–755, 1120, 2314',
+          'Rituale Romanum, Titulus II, Cap. IV (Ordo Baptismi Adultorum)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. I (Faith, Cases 2–3) & Vol. II (Baptism)'
+        ]
+      },
+      {
+        id: 'q14',
+        num: 14,
+        category: 'philosophy',
+        categoryLabel: 'II. Philosophy & India Apologetics',
+        question: 'What is the Scholastic proof for the existence of God (The Five Ways) and how does it answer modern atheism and secular scientism in Indian universities?',
+        answerHtml: `
+          <p class="mb-3">When engaging educated Indian youths infected by Western secularism, Marxism, or scientism, the missionary priest relies on St. Thomas Aquinas’s <strong>Five Ways (<span class="latin-term">Quinque Viae</span>, <span class="italic">ST</span> I, q. 2, a. 3)</strong>, which are rigorous metaphysical demonstrations grounded in the self-evident principles of <strong>Non-Contradiction, Causality, and Sufficient Reason</strong>.</p>
+          <ol class="list-decimal pl-5 space-y-1.5 mb-3">
+            <li><strong>From Motion (Change):</strong> Whatever is in motion (passing from potency to act) must be moved by another; an infinite regress of essentially subordinated movers is impossible; therefore there must be an <strong>Unmoved Mover</strong> (Pure Act).</li>
+            <li><strong>From Efficient Causality:</strong> No finite thing can be the efficient cause of itself; therefore there must be an <strong>Uncaused First Efficient Cause</strong> sustaining all secondary causes in being right now.</li>
+            <li><strong>From Contingency:</strong> Things in nature come to be and pass away (they are contingent, capable of not existing); if everything were contingent, nothing would exist now; therefore there must exist a <strong>Necessary Being</strong> whose essence is its own existence.</li>
+            <li><strong>From Degrees of Perfection:</strong> Creatures possess limited degrees of being, truth, and goodness; whatever possesses a perfection by participation requires a <strong>Maximum Being</strong> that possesses perfection by essence.</li>
+            <li><strong>From Finality (Governance of the World):</strong> Unintelligent natural bodies consistently act for definite, orderly ends; tending toward an end requires intelligence; therefore there exists a <strong>Supreme Intelligence</strong> ordering the universe.</li>
+          </ol>
+          <p><strong>Answering Scientism:</strong> Empirical science studies only <em>how</em> material phenomena change under secondary physical causes; it is metaphysically incompetent to explain <em>why</em> anything exists at all rather than nothing. St. Thomas does not offer a "god of the gaps" plugged into scientific ignorance, but proves <span class="latin-term">Ipsum Esse Subsistens</span>—the transcendent Cause of existence itself.</p>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae I, q. 2, a. 3 (The Five Ways)',
+          'Pope St. Pius X, Oath Against Modernism (1910, Article 1); Vatican I, Dei Filius Can. 1 (Dz. 1806)',
+          'Fr. Reginald Garrigou-Lagrange, O.P., God: His Existence and His Nature, Vol. I (ch. 3)',
+          'Sacred Congregation of Studies, 24 Thomistic Theses (1914, Theses XXII–XXIII)'
+        ]
+      },
+
+      // ==================== DOMAIN III: 1917 CODE OF CANON LAW & MISSIONARY JURISDICTION ====================
+      {
+        id: 'q15',
+        num: 15,
+        category: 'canon',
+        categoryLabel: 'III. 1917 Canon Law & Jurisdiction',
+        question: 'How does Canon 209 (Ecclesia Supplet) provide supplied jurisdiction for Confessions and Marriages in a state of necessity?',
+        answerHtml: `
+          <p class="mb-3">Under <strong>1917 CIC Canon 872</strong>, valid sacramental absolution requires both the Power of Order (<span class="latin-term">potestas ordinis</span>) and the Power of Jurisdiction (<span class="latin-term">potestas iurisdictionis</span>). When modernist local ordinaries refuse faculties unless a priest accepts Vatican II errors and the <span class="italic">Novus Ordo</span>, traditional missionary priests validly absolve penitents by <strong>Supplied Jurisdiction (<span class="latin-term">Ecclesia supplet</span>)</strong> under <strong>Canon 209</strong>:</p>
+          <div class="scholastic-quote">
+            "In errore communi aut in dubio positivo et probabili sive iuris sive facti, iurisdictionem supplet Ecclesia pro foro tum externo tum interno." — 1917 Code of Canon Law, Canon 209
+          </div>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Common Error (<span class="latin-term">Error Communis</span>):</strong> Whenever a priest ministers publicly in a missionary chapel and faithful approach him for confession, a public circumstance exists which leads the community to regard him as an authorized minister of the Church. To prevent the spiritual ruin of souls through invalid sacraments, the Church directly supplies jurisdiction for every confession.</li>
+            <li><strong>2. Positive and Probable Doubt (<span class="latin-term">Dubium Positivum et Probabile</span>):</strong> In the unprecedented crisis of the Church, solid canonical and Thomistic reasons (St. Thomas, <span class="italic">ST</span> II-II, q. 120 on <span class="latin-term">epikeia</span>; 1917 CIC Can. 20) establish a positive and probable doubt of law that positive ecclesiastical restrictions on jurisdiction cease when superiors abuse them against the salvation of souls (<span class="latin-term">Salus animarum suprema lex</span>). Under Canon 209, this positive and probable doubt triggers certain supplied jurisdiction.</li>
+            <li><strong>3. Danger of Death (Canon 882):</strong> In danger of death, <em>every</em> validly ordained priest—even without ordinary faculties—validly and licitly absolves any penitent from all sins and censures whatsoever.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 20, 209, 872, 882, 1098',
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 120 (On Epikeia)',
+          'Fr. Stanislaus Woywod, O.F.M., A Practical Commentary on the Code of Canon Law (Commentary on Can. 209)',
+          'The Casuist, Vol. IV, Case LXI (Supplied Jurisdiction in Common Error)'
+        ]
+      },
+      {
+        id: 'q16',
+        num: 16,
+        category: 'canon',
+        categoryLabel: 'III. 1917 Canon Law & Jurisdiction',
+        question: 'How does a missionary priest validly assist at Catholic marriages under the 1917 Code (Canon 1098 Extraordinary Form)?',
+        answerHtml: `
+          <p class="mb-3">By <strong>1917 CIC Canon 1094</strong> (codifying St. Pius X's 1907 decree <span class="italic">Ne Temere</span>), ordinary canonical form requires marriage consent to be exchanged before the local Ordinary, proper parish priest, or their delegated priest, plus two witnesses—<strong>except in the extraordinary cases explicitly provided by Canon 1098</strong>.</p>
+          <p class="mb-3"><strong>Application of Canon 1098 (Extraordinary Form Before Two Witnesses):</strong></p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>Condition of Grave Inconvenience (<span class="latin-term">Sine Gravi Incommodo</span>):</strong> Canon 1098 §1 decrees that if a competent parish priest or Ordinary cannot be had or approached without grave inconvenience, and this state of affairs is prudently foreseen to last for <strong>at least one month</strong>, Catholics validly and licitly contract marriage <strong>before two witnesses alone</strong>.</li>
+            <li><strong>Spiritual Grave Inconvenience in the Present Crisis:</strong> Traditional Catholics cannot approach modernist parish priests without grave spiritual peril (being subjected to heterodox marriage preparation, the <span class="italic">Novus Ordo</span>, or pressure to renounce Catholic Tradition). Thus Canon 1098 fully applies.</li>
+            <li><strong>Role of the Traditional Priest (Can. 1098 §2):</strong> Canon 1098 §2 states that if another priest is available (even without territorial delegation), he should be called to assist alongside the two witnesses. The traditional missionary priest conducts the full pre-nuptial freedom-to-marry inquiry (Canons 1019–1034), verifies the absence of diriment impediments, publishes Banns, witnesses the exchange of vows, imparts the traditional Nuptial Mass and Blessing, and meticulously records the marriage in the chapel's canonical register.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 1019–1034 & 1094–1099',
+          'Sacred Congregation of the Council, Decree Ne Temere (Aug. 2, 1907)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Matrimony, Clandestinity & Form)',
+          'The Casuist, Vol. III, Case I & Vol. V, Case XCVI'
+        ]
+      },
+      {
+        id: 'q17',
+        num: 17,
+        category: 'canon',
+        categoryLabel: 'III. 1917 Canon Law & Jurisdiction',
+        question: 'How should a missionary priest handle Mixed Marriages (Mixta Religio) and Disparity of Cult (Disparitas Cultus) in India?',
+        answerHtml: `
+          <p class="mb-3">In India, where Catholics are surrounded by non-Christians and Protestants, requests for mixed marriages require uncompromising fidelity to <strong>1917 CIC Canons 1060–1064 &amp; 1070–1071</strong> and Pope Pius XI's <span class="italic">Casti Connubii</span>.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Prohibitory vs. Diriment Impediment:</strong> Marriage between a Catholic and a baptized non-Catholic incurs the grave <em>prohibitory</em> impediment of <strong>Mixed Religion</strong> (Can. 1060). Marriage between a Catholic and an unbaptized person (Hindu, Muslim, Sikh, etc.) incurs the <em>diriment</em> (invalidating) impediment of <strong>Disparity of Cult</strong> (Can. 1070)—meaning such a marriage is <strong>null and void</strong> without a valid canonical dispensation.</li>
+            <li><strong>2. Strict Conditions for Any Dispensation (Canon 1061):</strong> A dispensation may never be granted unless: (a) there is a <strong>just and grave canonical cause</strong> (e.g., <span class="italic">angustia loci</span> / lack of Catholic partners in a remote village, avoiding concubinage); (b) the non-Catholic party gives written guarantees (<span class="latin-term">cautiones</span>) to remove all danger of perversion from the Catholic spouse, and <strong>both parties</strong> solemnly promise that <strong>all children</strong> will be baptized and educated exclusively as Catholics; and (c) there is <strong>moral certainty</strong> that the promises will actually be kept.</li>
+            <li><strong>3. Absolute Prohibition of Non-Catholic or Pagan Ceremonies (Can. 1063 &amp; 2319):</strong> Parties may <strong>never</strong> renew consent before a non-Catholic minister or Hindu priest (which incurs <span class="latin-term">latae sententiae</span> excommunication under Can. 2319 §1). Under Canon 1102, all sacred rites and the Nuptial Mass are prohibited in mixed marriages; the ceremony is performed simply outside the sanctuary without Mass.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 1060–1064, 1070–1071, 1102, 2319 §1',
+          'Pope Pius XI, Encyclical Casti Connubii on Christian Marriage (1930)',
+          'The Casuist, Vol. I, Case X & Vol. V, Case LXXXVIII'
+        ]
+      },
+      {
+        id: 'q18',
+        num: 18,
+        category: 'canon',
+        categoryLabel: 'III. 1917 Canon Law & Jurisdiction',
+        question: 'Under what Thomistic and canonical principles is resistance to modernist commands of superiors lawful and obligatory?',
+        answerHtml: `
+          <p class="mb-3">Young missionary priests are often accused of "disobedience" or "schism" when they refuse to adopt the <span class="italic">Novus Ordo</span> or submit to modernist compromises. St. Thomas Aquinas provides the exact theological answer in his treatise on Obedience (<span class="italic">ST</span> II-II, q. 104, a. 5):</p>
+          <div class="scholastic-quote">
+            "Subjects are not bound to obey their superiors if the latter command something contrary to the will of a higher authority, especially God. We ought to obey God rather than men (Acts 5:29)." — St. Thomas Aquinas, ST II-II, q. 104, a. 5
+          </div>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Ecclesiastical Authority Is Vicarious, Not Arbitrary:</strong> St. Paul reminds prelates that Christ gave them authority <em>"unto edification, and not unto destruction"</em> (2 Cor. 10:8). No human authority—not even the highest—can command a priest to abandon the Traditional Mass, compromise immutable dogma, or cooperate with Modernism.</li>
+            <li><strong>2. Fraternal Correction of Prelates (<span class="italic">ST</span> II-II, q. 33, a. 4 ad 2):</strong> St. Thomas explicitly teaches that when there is an imminent danger to the Faith, even subjects are bound to resist and publicly correct prelates, just as St. Paul resisted St. Peter to his face (Gal. 2:11).</li>
+            <li><strong>3. Immunity From Unjust Censures (1917 CIC Can. 2205):</strong> Under Canon 2205 §2–3, grave necessity and the duty to protect the Faith and souls excuse from any <span class="latin-term">latae sententiae</span> penalty. Following Archbishop Marcel Lefebvre's 1974 Declaration, resisting modernist commands without bitterness or rebellion—while praying for the Pope and recognizing his office—is not schism, but the highest fidelity to Eternal Rome.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 104, a. 5 (Limits of Obedience) & q. 33, a. 4 ad 2 (Correcting Prelates)',
+          'Pope Leo XIII, Encyclicals Diuturnum Illud (1881) & Libertas (1888)',
+          '1917 Code of Canon Law, Canon 2205 §2–3 (Necessity Excusing from Penalties)',
+          'Archbishop Marcel Lefebvre, Declaration of November 21, 1974'
+        ]
+      },
+      {
+        id: 'q19',
+        num: 19,
+        category: 'canon',
+        categoryLabel: 'III. 1917 Canon Law & Jurisdiction',
+        question: 'Why are the Latin language and Thomistic seminary formation (Canon 1366 §2) non-negotiable for missionary priests?',
+        answerHtml: `
+          <p class="mb-3">Far from being an obstacle in mission territories like India, the Church's sacred Latin language and the Scholastic method of St. Thomas Aquinas are indispensable weapons for preserving doctrinal purity across diverse languages and cultures.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Canonical Mandate of Thomism (1917 CIC Canon 1366 §2):</strong> Canon 1366 §2 commands that professors treat rational philosophy and theology and form students <em>"entirely according to the method, doctrine, and principles of the Angelic Doctor, and hold these as sacred."</em> As Pope Pius XII warned in <span class="italic">Humani Generis</span> (§31) and Pope St. Pius X in <span class="italic">Doctoris Angelici</span> (1914), abandoning Thomistic metaphysics leaves clergy defenseless against relativism, pantheism, and heresy.</li>
+            <li><strong>2. The Sacred Stability of Latin (Canon 819 &amp; <span class="italic">Veterum Sapientia</span>):</strong> Pope John XXIII reaffirmed in <span class="italic">Veterum Sapientia</span> (1962) that Latin is <strong>universal, immutable, and non-vernacular</strong>. In polyglot India—where regional languages are saturated with Hindu theological terms (<span class="italic">Avatar, Deva, Moksha, Dharma</span>)—the immutable Latin Roman Missal and Ritual guarantee that the sacrificial words of Consecration and the sacramental forms remain universally intact and uncorrupted by pagan semantics, uniting all Indian linguistic groups into one Roman Catholic family.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 1366 §2 (Thomistic Studies) & 819 (Liturgical Language)',
+          'Pope John XXIII, Apostolic Constitution Veterum Sapientia (Feb. 22, 1962)',
+          'Pope Pius XII, Encyclical Humani Generis (1950, §31)',
+          'Pope St. Pius X, Motu Proprio Doctoris Angelici (June 29, 1914)'
+        ]
+      },
+
+      // ==================== DOMAIN IV: MORAL THEOLOGY & PASTORAL CASUISTRY ====================
+      {
+        id: 'q20',
+        num: 20,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'How must a priest administer conditional Absolution and Extreme Unction to an unconscious or dying person in India?',
+        answerHtml: `
+          <p class="mb-3">In mission hospitals and remote villages, priests are frequently called to the bedside of patients already comatose or apparently deceased. Classic moral theology applies the principle <span class="latin-term">Sacramenta sunt propter homines</span>—always acting in favor of the dying soul whenever any solid probability of capacity exists.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Conditional Absolution (<span class="latin-term">Si capax es</span>):</strong> Even if an unconscious baptized Catholic lived carelessly and gave no external sign of sorrow before losing consciousness, the priest <strong>must impart conditional absolution</strong> (<span class="italic">"Si dispositus es, ego te absolvo..."</span>), since internal attrition and implicit desire for confession often occur in the final lucid moments (St. Alphonsus, Lib. VI, n. 482).</li>
+            <li><strong>2. Extreme Unction (1917 CIC Canons 940–947):</strong> Administer unconditionally to an unconscious practicing Catholic (Can. 942), and conditionally if it is doubtful whether the person is still alive, has reached the use of reason, or repented of manifest mortal sin (Can. 941). Because real death may follow apparent clinical death by 1 to 2 hours, administer both conditional absolution and conditional Extreme Unction within that window.</li>
+            <li><strong>3. Short Form in Urgent Necessity (Holy Office, April 26, 1906; Can. 947 §1):</strong> When death is imminent and time does not permit the five sense-anointings, make a single anointing on the forehead with Oil of the Sick using the short approved form: <span class="latin-term">"Per istam sanctam unctionem indulgeat tibi Dominus quidquid deliquisti. Amen."</span> If the patient survives, supply the individual sense-anointings and prayers afterward.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 882 & 940–947',
+          'Holy Office Decree on the Short Form of Extreme Unction (April 26, 1906)',
+          'Rituale Romanum, Titulus V, Cap. I (De Sacramento Extremae Unctionis)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Extreme Unction, Cases 1–2); The Casuist Vol. V, Case LXXIX'
+        ]
+      },
+      {
+        id: 'q21',
+        num: 21,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'How do we apply Formal vs. Material Cooperation (Cooperatio Formalis et Materialis) for Catholics in secular Indian workplaces?',
+        answerHtml: `
+          <p class="mb-3">Catholic professionals in India—doctors, nurses, teachers, IT workers, and civil servants—constantly face workplace pressures involving immoral policies (contraception, sterilization camps, abortion referrals, or compulsory office <span class="italic">pujas</span>). The confessor must apply the classic rules of <strong>Cooperation in Evil</strong>:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Formal Cooperation (<span class="latin-term">Cooperatio Formalis</span>) — NEVER Lawful:</strong> Occurs whenever one intends another's sin or performs an act that is intrinsically evil by its very nature (<span class="latin-term">ex obiecto</span>). A Catholic nurse or physician may <strong>never</strong> assist in performing an abortion, sterilization, or dispensing contraceptives—even under threat of termination. Nor may an employee donate money specifically earmarked to purchase idols or fund pagan <span class="italic">puja</span> offerings.</li>
+            <li><strong>2. Material Cooperation (<span class="latin-term">Cooperatio Materialis</span>):</strong> Occurs when one performs an act morally good or indifferent in itself without intending the sin of another, though foreseeing its abuse. <em>Immediate</em> material cooperation in grave evil (e.g., handing surgical instruments during an abortion) is gravely illicit. <em>Remote</em> material cooperation (e.g., general clerical hospital billing, or contributing to a general staff social fund whose primary purpose is a secular meal, without participating in religious rituals) may be tolerated <strong>only</strong> when: (a) the act is indifferent in itself; (b) there is a <strong>proportionately grave cause</strong> (such as family livelihood); and (c) all <strong>scandal</strong> is effectively prevented.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Alphonsus Liguori, Theologia Moralis Lib. II, tr. 3, n. 63 (On Cooperation in Evil)',
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 62, a. 7 & q. 43 (On Scandal)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. I (Scandal & Cooperation)',
+          'The Casuist, Vol. V, Cases II–III (Cooperation in Secular Occupations)'
+        ]
+      },
+      {
+        id: 'q22',
+        num: 22,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'What are the absolute obligations of the Seal of Confession (Sigillum Sacramentale) under the 1917 Code?',
+        answerHtml: `
+          <p class="mb-3">The <strong>Sacramental Seal (<span class="latin-term">sigillum sacramentale</span>)</strong> is of divine law, absolute, and admits of <strong>no exception whatsoever</strong>—not to save a human life, not to prevent a crime, not under civil subpoena in court, and not even after the penitent's death (<strong>1917 CIC Can. 889 §1</strong>). Direct violation incurs a <span class="latin-term">latae sententiae</span> excommunication reserved <span class="latin-term">specialissimo modo</span> to the Holy See (<strong>Can. 2369 §1</strong>).</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>Direct vs. Indirect Violation (Can. 889):</strong> Direct violation reveals both the sin and the penitent's identity (admitting no lightness of matter). Indirect violation is any word, sign, or behavior creating danger of suspicion—likewise gravely sinful. Interpreters and accidental eavesdroppers are equally bound (Can. 889 §2).</li>
+            <li><strong>Prohibition of External Governance Use (Can. 890):</strong> A confessor is strictly forbidden to make <em>any</em> use of knowledge gained solely in confession that causes grievance to the penitent—even when there is zero danger of revealing the sin (e.g., denying a parishioner an office, dismissing an employee, or altering external treatment). Outside the confessional, the priest knows nothing (<span class="latin-term">tamquam Deus</span>).</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 889–890 & 2369 §1',
+          'St. Thomas Aquinas, Summa Theologiae, Supplementum q. 11, aa. 1–5',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Penance, Case 29: Use of Confessional Knowledge)',
+          'The Casuist, Vol. IV, Cases XXX & LXII'
+        ]
+      },
+      {
+        id: 'q23',
+        num: 23,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'How should a confessor judge Restitution, Just Price, and Usury (Vix Pervenit) in commercial and family disputes?',
+        answerHtml: `
+          <p class="mb-3">In Indian mission territories where predatory moneylending, dowry extortion, land disputes, and wage injustice are widespread, the confessor must enforce <strong>commutative justice</strong> according to St. Thomas Aquinas (<span class="italic">ST</span> II-II, qq. 62, 77–78) and Pope Benedict XIV’s encyclical <span class="italic">Vix Pervenit</span> (1745).</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Obligation of Restitution (<span class="italic">ST</span> II-II, q. 62):</strong> St. Augustine’s maxim binds strictly: <span class="latin-term">"Non remittitur peccatum nisi restituatur ablatum."</span> Absolution cannot be granted to a thief, defrauder, or unjust damager unless he restores the stolen property or makes a sincere, concrete resolve to restore it as soon as he is able. If the injured party cannot be found, restitution is made to the poor or pious causes.</li>
+            <li><strong>2. Condemnation of Usury (<span class="italic">Vix Pervenit</span> &amp; <span class="italic">ST</span> II-II, q. 78):</strong> Charging interest solely by virtue of a loan (<span class="latin-term">ex vi mutui</span>) is intrinsically evil usury. Moderate compensation on loans is lawful only when genuine <em>extrinsic titles</em> exist: emergent loss (<span class="latin-term">damnum emergens</span>), cessation of probable gain (<span class="latin-term">lucrum cessans</span>), extraordinary risk to the principal (<span class="latin-term">periculum sortis</span>), or a just legal rate fixed for the common good. Predatory rural moneylending at crushing interest rates is a grave mortal sin crying to heaven for vengeance.</li>
+            <li><strong>3. Just Price &amp; Just Wage (<span class="italic">ST</span> II-II, q. 77):</strong> Merchants must observe the common just price without falsifying weights or exploiting a neighbor's desperate need; employers must pay a living family wage promptly without fraud.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Thomas Aquinas, Summa Theologiae II-II, qq. 62 (Restitution), 77 (Just Price), & 78 (Usury)',
+          'Pope Benedict XIV, Encyclical Vix Pervenit on Usury and Other Dishonest Profit (Nov. 1, 1745)',
+          'Fr. Denis Fahey, C.S.Sp., Money Manipulation and the Social Order (1944)',
+          'The Casuist, Vol. I, Cases VI, XV & XXVII'
+        ]
+      },
+      {
+        id: 'q24',
+        num: 24,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'How should a confessor diagnose and treat Scrupulous penitents vs. Lax/Habitual sinners (Occasionarii & Recidivi)?',
+        answerHtml: `
+          <p class="mb-3">As physician and judge of souls, the confessor must never treat a scrupulous soul with harshness nor a hardened recidivist with laxity. St. Alphonsus Liguori (<span class="italic">Praxis Confessarii</span>) provides clear pastoral rules:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Scrupulous Penitent:</strong> Characterized by seeing mortal sin where none exists, obsessing over doubtful consent to temptations, and wanting to repeat past confessions. <strong>Remedy:</strong> Require blind obedience to one fixed confessor; forbid repeating past confessions or making general confessions; command him never to confess any sin unless he can swear with moral certainty that he gave full deliberate consent; prohibit rigoristic reading; and train him to despise scruples as temptations against trust in God.</li>
+            <li><strong>2. Habitual Sinners &amp; Proximate Occasions (<span class="latin-term">Occasionarii et Recidivi</span>):</strong> If a penitent lives in a <strong>voluntary proximate occasion of mortal sin</strong> (e.g., immoral company-keeping, concubinage, illicit digital habits), absolution <strong>must be denied or deferred</strong> until he removes the occasion or gives solid proof of immediate removal. If the occasion is physically or morally <em>necessary</em>, he must faithfully apply supernatural remedies (daily Rosary, custody of the eyes, fleeing immediate triggers) to make it remote. For habitual recidivists who return repeatedly with the same mortal sins without having used prescribed remedies, St. Alphonsus counsels prudently deferring absolution briefly to awaken true supernatural contrition (<span class="italic">Praxis Confessarii</span>, nn. 63–75).</li>
+          </ul>
+        `,
+        sources: [
+          'St. Alphonsus Liguori, Praxis Confessarii nn. 11–18 (Scrupulous) & nn. 63–75 (Occasionarii & Recidivi)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. I (Conscience & Scruples) & Vol. II (Penance, Case 27)',
+          'The Casuist, Vol. I, Case XI & Vol. V, Case LXIII'
+        ]
+      },
+      {
+        id: 'q25',
+        num: 25,
+        category: 'moral',
+        categoryLabel: 'IV. Moral Casuistry',
+        question: 'What is the Catholic moral teaching on Contraception, Abortion, and the Conjugal Act in missionary confessionals?',
+        answerHtml: `
+          <p class="mb-3">In India—where state-backed population control aggressively promotes tubal ligation, vasectomy, and chemical contraception—the missionary priest must uphold Pope Pius XI's infallible moral teaching in <strong><span class="italic">Casti Connubii</span> (1930)</strong> without compromise:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Intrinsic Evil of Contraception &amp; Sterilization:</strong> Any use of matrimony deliberately frustrated in its natural power to generate life (artificial birth control, <span class="italic">onanism</span>, direct sterilization) is intrinsically evil and always a mortal sin against the natural and divine law. No economic poverty or medical difficulty can ever justify doing an intrinsically evil act (<span class="italic">Casti Connubii</span>, §§54–56).</li>
+            <li><strong>2. Direct Abortion &amp; Automatic Excommunication (1917 CIC Can. 2350 §1):</strong> Direct abortion is the direct murder of an innocent human being and is never lawful—not even to save the mother's life. Under <strong>Canon 2350 §1</strong>, all who procure an abortion with effect—<strong>including the mother herself</strong>—incur a <span class="latin-term">latae sententiae</span> excommunication reserved to the Ordinary.</li>
+            <li><strong>3. Prudent Confessional Charity:</strong> While never watering down God's law, the confessor must instruct spouses with paternal compassion, encouraging trust in Divine Providence, explaining that periodic continence for grave reasons (never with a contraceptive mentality) is distinct from artificial frustration, and offering practical parish solidarity to large poor families.</li>
+          </ul>
+        `,
+        sources: [
+          'Pope Pius XI, Encyclical Casti Connubii (Dec. 31, 1930, §§54–65, Dz. 2239–2242)',
+          '1917 Code of Canon Law, Canon 2350 §1 (Excommunication for Procuring Abortion)',
+          'St. Thomas Aquinas, Summa Contra Gentiles Book III, c. 122',
+          'The Casuist, Vol. I, Case LXXI & Vol. III, Case XXXVII'
+        ]
+      },
+
+      // ==================== DOMAIN V: IGNATIAN SPIRITUALITY & SACERDOTAL RULE ====================
+      {
+        id: 'q26',
+        num: 26,
+        category: 'spirituality',
+        categoryLabel: 'V. Ignatian Spirituality & Rule',
+        question: 'How does a lone missionary priest maintain his daily Horarium and interior life without a large community?',
+        answerHtml: `
+          <p class="mb-3">Archbishop Marcel Lefebvre—drawing on decades of solitary missionary life in Africa—warned that a priest living alone in a remote mission chapel faces no greater peril than abandoning his daily <strong>Horarium</strong>. Without seminary bells, activism (<span class="latin-term">haeresis operosa</span>) quickly dries up the soul.</p>
+          <p class="mb-3"><strong>The Five Non-Negotiable Daily Pillars (1917 CIC Canons 125 &amp; 135):</strong></p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>1. Daily Mental Prayer (30–60 min.):</strong> Never omit morning meditation before Mass; as St. John Eudes writes, mental prayer is as vital to the priest's soul as bread is to the body.</li>
+            <li><strong>2. Holy Sacrifice of the Mass:</strong> Offered daily with 15 minutes of formal preparation and 15 minutes of silent thanksgiving (<span class="italic">Gratiarum Actio</span>), even when celebrating with a single server.</li>
+            <li><strong>3. Integral Roman Breviary (Can. 135):</strong> Recite all canonical Hours <span class="italic">digne, attente ac devote</span>, distributed throughout the day rather than rushed at midnight.</li>
+            <li><strong>4. Daily Rosary, Spiritual Reading &amp; Ignatian Examens:</strong> Pray the Rosary daily, read 20 minutes of sound spiritual authors, and perform both the midday Particular Examen and evening General Examen.</li>
+            <li><strong>5. Regular Confession &amp; Annual Retreat (Can. 125–126):</strong> Confess weekly or bi-weekly whenever a brother priest is accessible, and make a strict annual 5-day Ignatian retreat in complete silence.</li>
+          </ul>
+        `,
+        sources: [
+          'Pope St. Pius X, Exhortation to the Catholic Clergy Haerent Animo (Aug. 4, 1908)',
+          '1917 Code of Canon Law, Canons 125–126 (Mental Prayer, Confession, Retreat) & 135 (Divine Office)',
+          'Archbishop Marcel Lefebvre, Spiritual Journey (1990)',
+          'St. John Eudes, The Priest: His Dignity and Obligations (Chapter IV: The Spiritual Life of the Priest)'
+        ]
+      },
+      {
+        id: 'q27',
+        num: 27,
+        category: 'spirituality',
+        categoryLabel: 'V. Ignatian Spirituality & Rule',
+        question: 'How are St. Ignatius of Loyola’s Rules for the Discernment of Spirits applied to missionary desolation and temptation?',
+        answerHtml: `
+          <p class="mb-3">St. Ignatius of Loyola’s <strong>Rules for the Discernment of Spirits</strong> (<span class="italic">Spiritual Exercises</span>, nn. 313–336) are essential survival tools for a lone missionary in India facing heat, loneliness, apparent sterility, or doctrinal pressure.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Never Make a Change in Desolation (First Week, Rule 5, n. 318):</strong> When overwhelmed by discouragement, dryness, or temptation to abandon a difficult mission station, St. Ignatius commands: stand immovable in the resolutions made during consolation; intensify prayer, meditation, and penance; and wait for the storm to pass.</li>
+            <li><strong>2. Unmasking the "Angel of Light" (Second Week, Rule 4, n. 332):</strong> To zealous priests, Satan rarely proposes open sin; instead he enters <span class="latin-term">sub specie boni</span> ("under the appearance of good")—suggesting "pastoral flexibility," ecumenical compromises, or neglecting prayer for "urgent apostolic work." Always examine the beginning, middle, and <em>end (tail)</em> of every thought: if it leads away from the Cross, humility, or immutable Tradition, it is from the enemy.</li>
+            <li><strong>3. Authentic <span class="latin-term">Sentire cum Ecclesia</span> (nn. 352–370):</strong> St. Ignatius's Rules for Thinking with the Church explicitly praise Scholastic theology (St. Thomas), the Traditional Mass, frequent confession, relics, and fasting. True Catholic obedience aligns with the timeless Magisterium of all centuries, never with modernist novelties that contradict it.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Ignatius of Loyola, Spiritual Exercises, Rules for the Discernment of Spirits (nn. 313–336) & Rules for Thinking with the Church (nn. 352–370)',
+          'Fr. Reginald Garrigou-Lagrange, O.P., The Three Ages of the Interior Life, Vol. II',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Duties of Religious, Case 5)'
+        ]
+      },
+      {
+        id: 'q28',
+        num: 28,
+        category: 'spirituality',
+        categoryLabel: 'V. Ignatian Spirituality & Rule',
+        question: 'How does Fr. Garrigou-Lagrange’s "Three Ages of the Interior Life" guide a priest’s spiritual direction of souls?',
+        answerHtml: `
+          <p class="mb-3">Fr. Reginald Garrigou-Lagrange, O.P., synthesized the mystical theology of St. Thomas Aquinas and St. John of the Cross into <strong>The Three Ages of the Interior Life</strong>, reaffirming that the full development of sanctifying grace—culminating in infused contemplation—is the normal summit of the Christian life for all baptized souls, not an optional luxury.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Purgative Way (Beginners):</strong> Focused on breaking mortal sin, uprooting deliberate venial sin, practicing external and internal mortification, and acquiring discursive meditation under the Gifts of Fear of the Lord and Fortitude.</li>
+            <li><strong>2. The Illuminative Way (Proficients):</strong> Souls who have passed through the passive purification of the senses grow in solid infused virtues, imitation of Christ's mysteries, and affective prayer of simplicity under the Gifts of Knowledge, Counsel, and Piety.</li>
+            <li><strong>3. The Unitive Way (The Perfect):</strong> Souls purified by the dark night of the spirit live in habitual union with the Indwelling Trinity, guided swiftly by the Gifts of Understanding and Wisdom (<span class="italic">ST</span> I-II, q. 68). As St. Thomas teaches (<span class="italic">ST</span> II-II, q. 40, a. 1 ad 2), the priest's apostolic fruitfulness must overflow <em>from the abundance of contemplation</em> (<span class="latin-term">ex plenitudine contemplationis</span>).</li>
+          </ul>
+        `,
+        sources: [
+          'Fr. Reginald Garrigou-Lagrange, O.P., The Three Ages of the Interior Life (Vols. I–II) & Christian Perfection and Contemplation',
+          'St. Thomas Aquinas, Summa Theologiae II-II, q. 24, a. 9 (Three Degrees of Charity) & I-II, q. 68 (Seven Gifts of the Holy Ghost)'
+        ]
+      },
+      {
+        id: 'q29',
+        num: 29,
+        category: 'spirituality',
+        categoryLabel: 'V. Ignatian Spirituality & Rule',
+        question: 'Why must a missionary priest strictly observe clerical modesty, wear the cassock, and practice Canon 133 custody?',
+        answerHtml: `
+          <p class="mb-3"><strong>1917 CIC Canon 136 §1</strong> obliges all clerics to wear ecclesiastical dress (the cassock/soutane) and tonsure, forbidding secular attire. In India—a profoundly religious culture where even non-Christian ascetics wear distinctive sacred garb—the cassock is a <strong>silent sermon</strong> proclaiming that the priest belongs exclusively to God (<span class="latin-term">Dominus pars hereditatis meae</span>, Ps. 15:5).</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>Supernatural Armor:</strong> Wearing the cassock (black, or white tropical cassock with Roman collar where local missionary climate and legitimate custom warrant) visibly protects the priest from worldly familiarity, secular venues, theaters, and taverns (<strong>Can. 140</strong>).</li>
+            <li><strong>Strict Prudence Under Canon 133:</strong> A lone missionary priest must strictly guard his chastity and reputation by observing <strong>Canon 133</strong>: never allowing women to reside in the rectory (save close blood relatives or elderly, unimpeachable housekeepers separated from private quarters), never conversing with women behind closed doors, always using an open or windowed parlor for counseling, and avoiding traveling alone in a vehicle with a woman without a companion.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 133 (Custody & Rectory Household), 136 (Clerical Dress), & 140 (Prohibited Entertainments)',
+          'Pope St. Pius X, Exhortation Haerent Animo (1908)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Duties of Clerics)'
+        ]
+      },
+      {
+        id: 'q30',
+        num: 30,
+        category: 'spirituality',
+        categoryLabel: 'V. Ignatian Spirituality & Rule',
+        question: 'How should a missionary priest preach the 5-Day Ignatian Spiritual Exercises to Indian laity and families?',
+        answerHtml: `
+          <p class="mb-3">Pope Pius XI (<span class="italic">Mens Nostra</span>, 1929) declared the Ignatian Spiritual Exercises the most effective instrument for the sanctification of souls and the conversion of nations—the very furnace that forged St. Francis Xavier for India. When preaching the classic <strong>5-day condensation</strong> to lay retreatants:</p>
+          <ul class="list-disc pl-5 space-y-1.5 mb-3">
+            <li><strong>Strict Silence &amp; Structure:</strong> Enforce complete silence from the opening evening through the closing morning (reading Lives of the Saints or <span class="italic">The Imitation of Christ</span> at meals), combined with daily Traditional Mass, Rosary, Stations of the Cross, and three to four structured meditations per day.</li>
+            <li><strong>Days 1–2 (First Week — Purgative):</strong> Preach the <span class="italic">Principle and Foundation</span> (n. 23), the Triple Sin, Death, Judgment, and Hell, guiding every retreatant to a sincere <strong>General Confession</strong>.</li>
+            <li><strong>Days 3–4 (Second Week — Illuminative):</strong> Preach the <span class="italic">Kingdom of Christ</span>, the Incarnation, the <span class="italic">Two Standards</span> (Lucifer's riches/honors/pride vs. Christ's poverty/humiliations/humility), and the <span class="italic">Three Classes of Men</span>, leading to concrete resolutions for Catholic family life.</li>
+            <li><strong>Day 5 (Third &amp; Fourth Weeks — Unitive):</strong> Meditate on the Passion of Our Lord, the Resurrection, and the <span class="italic">Contemplatio ad Amorem</span> (<span class="italic">Suscipe</span>), concluding with enrollment in the Brown Scapular and the Papal Blessing.</li>
+          </ul>
+        `,
+        sources: [
+          'St. Ignatius of Loyola, Spiritual Exercises (Principle & Foundation n. 23; Two Standards nn. 136–148; Contemplatio n. 230)',
+          'Pope Pius XI, Encyclical Mens Nostra on Promoting Spiritual Exercises (Dec. 20, 1929)',
+          'Archbishop Marcel Lefebvre, Spiritual Journey (Chapter on the Spiritual Exercises)'
+        ]
+      },
+
+      // ==================== DOMAIN VI: MISSIONARY CHAPEL ADMINISTRATION ====================
+      {
+        id: 'q31',
+        num: 31,
+        category: 'administration',
+        categoryLabel: 'VI. Chapel Administration',
+        question: 'How must a missionary priest keep Canonical Registers (Canon 470) and Mass Stipend Ledgers (Ut Debita)?',
+        answerHtml: `
+          <p class="mb-3">In independent missionary chapels, meticulous canonical record-keeping is a <strong>grave duty of justice</strong> so that the faithful can always prove their Baptism, Confirmation, and valid Marriage.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. The Five Mandatory Registers (1917 CIC Canon 470 §1):</strong> Maintain bound, permanent-ink ledgers locked safely in the chapel archive: (a) <strong>Liber Baptizatorum</strong> (with wide right margins to annotate Confirmation, Marriage, or Holy Orders, Can. 470 §2); (b) <strong>Liber Confirmatorum</strong>; (c) <strong>Liber Matrimoniorum</strong> (signed by spouses, two witnesses, and priest, transcribed into the baptismal register, Can. 1103); (d) <strong>Liber Defunctorum</strong>; and (e) <strong>Liber de Statu Animarum</strong> (mission census).</li>
+            <li><strong>2. Strict Justice in Mass Stipends (<span class="italic">Ut Debita</span> &amp; Canons 827–844):</strong> Every priest must maintain a personal bound stipend ledger recording every intention, date received, and date celebrated (Can. 843). Never accept more manual Masses than can be discharged within one year (Can. 835); never traffic in stipends or exchange them for merchandise (Can. 827); and if transferring intentions to another trustworthy priest, hand over the <strong>entire stipend received</strong> without deducting a single rupee (Can. 840 §1), remaining responsible in conscience until notified of celebration (Can. 839).</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 470, 777, 827–844, & 1103',
+          'Sacred Congregation of the Council, Decree Ut Debita (May 11, 1904)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Holy Eucharist, Case 10)',
+          'The Casuist, Vol. I, Cases XII & LI (Mass Stipend Obligations)'
+        ]
+      },
+      {
+        id: 'q32',
+        num: 32,
+        category: 'administration',
+        categoryLabel: 'VI. Chapel Administration',
+        question: 'What are the canonical rules for Sunday Bination/Trination and Mass Stipends on mission circuits?',
+        answerHtml: `
+          <p class="mb-3">Missionary priests serving multiple scattered chapels across vast Indian distances frequently celebrate two (or in urgent mission necessity, three) Masses on Sundays and Holy Days of Obligation.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Bination &amp; Trination (1917 CIC Canon 806):</strong> Normally a priest celebrates only one Mass per day (except Christmas and All Souls' Day, when three are permitted). When a notable part of the faithful would otherwise miss Sunday Mass, the priest may binate (or trinate in true mission necessity by superior's faculties or <span class="latin-term">epikeia</span>).</li>
+            <li><strong>2. Strict Rule of One Stipend Per Day (Canon 824 §2):</strong> Except on Christmas Day, a priest who celebrates two or three Masses on the same day <strong>may accept a stipend for only ONE Mass</strong>. The second and third Masses must be offered freely for the mission flock or the intentions of the Church without accepting an additional stipend.</li>
+            <li><strong>3. Eucharistic Fast &amp; Ablution Protocol (Canon 808 &amp; <span class="italic">Ritus Servandus</span>):</strong> When binating, the priest must not consume the wine/water ablutions at the first Mass (which would break the strict fast for the second Mass). Instead, he purifies his fingers in the small glass ablution vessel, wipes the chalice carefully with the purificator, and reserves the ablution water to be consumed at the final Mass (or poured into the sacrarium after the last Mass).</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 806 (Bination), 808 (Eucharistic Fast), & 824 §2 (One Stipend Per Day)',
+          'Missale Romanum, Ritus Servandus in Celebratione Missae',
+          'The Casuist, Vol. II, Case LXIV & Vol. IV, Case L (Bination and Interruption of Mass)'
+        ]
+      },
+      {
+        id: 'q33',
+        num: 33,
+        category: 'administration',
+        categoryLabel: 'VI. Chapel Administration',
+        question: 'How must a priest ensure valid Altar Bread and Wine and preserve liturgical dignity in India’s tropical climate?',
+        answerHtml: `
+          <p class="mb-3">Extreme heat and monsoon humidity in India pose real physical threats to the validity of Eucharistic matter. The missionary priest must guard <strong>1917 CIC Canon 815</strong> and the <span class="italic">De Defectibus</span> of the Roman Missal with utmost vigilance:</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Valid Altar Bread (Can. 815 §1):</strong> Must be made solely of <strong>pure wheaten flour and natural water</strong>, unleavened (for the Latin Rite), and recently baked. During humid Indian monsoons, store hosts in airtight metal tins with silica desiccant, and renew the Sacred Hosts in the tabernacle frequently (every 7–14 days) so they never grow moldy or corrupt—which destroys the validity of the species.</li>
+            <li><strong>2. Valid Altar Wine (Can. 815 §2):</strong> Must be <strong>pure, natural fermented juice of the grape</strong> (<span class="italic">de genimine vitis</span>), uncorrupted and not turned to vinegar (<span class="italic">acetum</span>). Never use commercial Indian table wines adulterated with refined sugar, chemical flavorings, or non-grape spirits. Source certified canonical altar wine or ferment pure grapes/raisins under strict supervision.</li>
+            <li><strong>3. Sacred Linens &amp; Sacrarium (Can. 1306 §2):</strong> Purificators, corporals, and palls used at Mass may not be handed directly to lay laundresses before a cleric in major orders performs the <strong>first washing</strong> in a dedicated basin, pouring the water into the <span class="italic">sacrarium</span> (or directly into clean earth where no one walks).</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 815 (Eucharistic Matter) & 1306 §2 (Washing of Sacred Linens)',
+          'Missale Romanum, De Defectibus in Celebratione Missarum Occurrentibus',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Holy Eucharist, Cases 1 & 15)',
+          'The Casuist, Vol. II, Case XIX (Washing the Church Linens)'
+        ]
+      },
+      {
+        id: 'q34',
+        num: 34,
+        category: 'administration',
+        categoryLabel: 'VI. Chapel Administration',
+        question: 'How should a priest organize Chapel Trusts, balance Sacred Study with Sick Calls, and establish Catechism & Sodalities?',
+        answerHtml: `
+          <p class="mb-3">Enduring missionary chapels require transparent temporal governance, ordered pastoral priorities, and systematic formation of the laity.</p>
+          <ul class="list-disc pl-5 space-y-2 mb-3">
+            <li><strong>1. Civil Trusts &amp; Financial Integrity (1917 CIC Canons 1518–1523):</strong> Register chapel land and buildings under a lawful Indian Religious/Charitable Trust controlled by faithful traditional trustees—never in a private individual's personal name. Keep chapel funds strictly separate from personal accounts, maintain transparent audits with a lay finance committee (which advises on temporalities without interfering in spiritual authority), and strictly avoid legacy-hunting or commercial trading (Can. 142).</li>
+            <li><strong>2. Balancing Study (<span class="italic">Attende Lectioni</span>) with Sick Calls (Can. 129 &amp; 468):</strong> As Slater (<span class="italic">Cases of Conscience</span>, Vol. II, Cases 9–10) demonstrates, a missionary must guard a fixed daily hour for sacred study and serious sermon preparation (never substituting casual reading for Sunday preaching), while dropping everything immediately whenever an urgent sick call arrives (<span class="italic">Rituale Romanum, De Visitatione et Cura Infirmorum</span>): <em>"Better go without necessity ten times than miss one dying soul."</em></li>
+            <li><strong>3. Catechism &amp; Traditional Sodalities (Canons 1329–1336):</strong> Following Pope St. Pius X (<span class="italic">Acerbo Nimis</span>, 1905), banish modernist catechisms and teach children and adults systematically using the <strong>Catechism of St. Pius X</strong> or <strong>Baltimore Catechism</strong>. Guard children from paganized or modernist schools (Can. 1374), and establish traditional lay sodalities: the <strong>Altar Boys' Guild of St. Tarcisius</strong>, the <strong>Confraternity of the Most Holy Rosary</strong>, and the <strong>Archconfraternity of Christian Mothers</strong>.</li>
+          </ul>
+        `,
+        sources: [
+          '1917 Code of Canon Law, Canons 129, 142, 467–468, 1329–1336, 1374, & 1518–1523',
+          'Rituale Romanum, Titulus V, Cap. IV (De Visitatione et Cura Infirmorum)',
+          'Pope St. Pius X, Encyclical Acerbo Nimis on Teaching Christian Doctrine (April 15, 1905)',
+          'Fr. Thomas Slater, S.J., Cases of Conscience Vol. II (Duties of Clerics, Cases 9–10); The Casuist Vol. I, Case XLIX'
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // APPLICATION STATE & DOM REFERENCES
+    // =========================================================================
+    let currentCategory = 'all';
+    let currentSearch = '';
+    let expandedIds = new Set(['q1', 'q2', 'q7', 'q8']); // Priority questions expanded initially
+    let pinnedIds = new Set(JSON.parse(localStorage.getItem('vms_missionary_pins_v2') || '[]'));
+
+    const qaListEl = document.getElementById('qaList');
+    const searchInputEl = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const visibleCounterEl = document.getElementById('visibleCounter');
+    const pinnedCountEl = document.getElementById('pinnedCount');
+    const tabPinnedCountEl = document.getElementById('tabPinnedCount');
+    const emptyStateEl = document.getElementById('emptyState');
+    const pinnedBannerEl = document.getElementById('pinnedBanner');
+    const togglePinnedViewBtn = document.getElementById('togglePinnedViewBtn');
+
+    // =========================================================================
+    // SAFE SEARCH HIGHLIGHTER
+    // =========================================================================
+    function highlightTextInHtml(htmlString, query) {
+      if (!query || query.trim().length < 2) return htmlString;
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = htmlString;
+
+      const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${escapedQuery})`, 'gi');
+
+      function walk(node) {
+        if (node.nodeType === Node.TEXT_NODE) {
+          const val = node.nodeValue;
+          if (regex.test(val)) {
+            const span = document.createElement('span');
+            span.innerHTML = val.replace(regex, '<mark class="search-hl">$1</mark>');
+            node.parentNode.replaceChild(span, node);
+          }
+        } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName !== 'SCRIPT' && node.tagName !== 'STYLE') {
+          Array.from(node.childNodes).forEach(walk);
+        }
+      }
+      walk(tempDiv);
+      return tempDiv.innerHTML;
+    }
+
+    // =========================================================================
+    // TOAST NOTIFICATION
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    // =========================================================================
+    // UPDATE CATEGORY PILL ACTIVE STYLES
+    // =========================================================================
+    function updateCategoryPillsUI() {
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        const isActive = btn.dataset.cat === currentCategory;
+        if (isActive) {
+          btn.classList.add('bg-crimson', 'text-white', 'font-semibold', 'shadow-xs');
+          btn.classList.remove('bg-parchment', 'bg-gold-tint', 'text-stone-700', 'text-crimson-dark', 'font-medium', 'border', 'border-stone-300', 'border-gold/60');
+        } else {
+          btn.classList.remove('bg-crimson', 'text-white', 'font-semibold', 'shadow-xs');
+          if (btn.dataset.cat === 'pinned') {
+            btn.classList.add('bg-gold-tint', 'text-crimson-dark', 'font-medium', 'border', 'border-gold/60');
+          } else {
+            btn.classList.add('bg-parchment', 'text-stone-700', 'font-medium', 'border', 'border-stone-300');
+          }
+        }
+      });
+
+      if (currentCategory === 'pinned') {
+        pinnedBannerEl.classList.remove('hidden');
+        togglePinnedViewBtn.classList.add('bg-crimson', 'text-white');
+        togglePinnedViewBtn.classList.remove('bg-gold-tint', 'text-crimson-dark');
+      } else {
+        pinnedBannerEl.classList.add('hidden');
+        togglePinnedViewBtn.classList.remove('bg-crimson', 'text-white');
+        togglePinnedViewBtn.classList.add('bg-gold-tint', 'text-crimson-dark');
+      }
+    }
+
+    // =========================================================================
+    // RENDER Q&A LIST
+    // =========================================================================
+    function renderQAs() {
+      pinnedCountEl.textContent = pinnedIds.size;
+      tabPinnedCountEl.textContent = pinnedIds.size;
+      updateCategoryPillsUI();
+
+      const query = currentSearch.trim().toLowerCase();
+      const filtered = QA_DATABASE.filter(item => {
+        if (currentCategory === 'pinned' && !pinnedIds.has(item.id)) return false;
+        if (currentCategory !== 'all' && currentCategory !== 'pinned' && item.category !== currentCategory) return false;
+
+        if (query) {
+          const searchableText = (
+            `q.${item.num} ` +
+            item.question + ' ' +
+            item.categoryLabel + ' ' +
+            item.answerHtml.replace(/<[^>]+>/g, ' ') + ' ' +
+            item.sources.join(' ')
+          ).toLowerCase();
+          return searchableText.includes(query);
+        }
+        return true;
+      });
+
+      visibleCounterEl.textContent = `${filtered.length} Question${filtered.length === 1 ? '' : 's'}`;
+
+      if (filtered.length === 0) {
+        qaListEl.innerHTML = '';
+        emptyStateEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyStateEl.classList.add('hidden');
+
+      qaListEl.innerHTML = filtered.map(item => {
+        const isExpanded = query.length >= 2 ? true : expandedIds.has(item.id);
+        const isPinned = pinnedIds.has(item.id);
+
+        const displayedQuestion = highlightTextInHtml(item.question, currentSearch);
+        const displayedAnswer = highlightTextInHtml(item.answerHtml, currentSearch);
+        const sourcesListHtml = item.sources
+          .map(src => `<li>${highlightTextInHtml(src, currentSearch)}</li>`)
+          .join('');
+
+        return `
+          <article id="${item.id}" class="qa-card bg-white rounded-xl border ${isExpanded ? 'border-gold/80 shadow-md' : 'border-stone-200/90 shadow-xs'} transition-all overflow-hidden scroll-mt-44">
+            <!-- Accordion Header -->
+            <div class="p-4 sm:p-5 flex items-start justify-between gap-3 cursor-pointer hover:bg-parchment/70 transition" onclick="toggleCard('${item.id}')">
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="font-cinzel text-xs font-bold text-white bg-crimson px-2.5 py-0.5 rounded">
+                    Q.${item.num}
+                  </span>
+                  ${item.priority ? `<span class="font-sans text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-gold/25 text-crimson-dark border border-gold/60">Priority Missionary Question</span>` : ''}
+                  <span class="font-sans text-[11px] font-semibold uppercase tracking-wider text-gold-dark">
+                    ${item.categoryLabel}
+                  </span>
+                </div>
+                <h3 class="font-crimsonPro text-xl sm:text-[22px] font-bold text-charcoal leading-snug">
+                  ${displayedQuestion}
+                </h3>
+              </div>
+
+              <!-- Action Icons -->
+              <div class="flex items-center gap-1.5 shrink-0 no-print" onclick="event.stopPropagation()">
+                <button
+                  onclick="togglePin('${item.id}')"
+                  class="p-2 rounded-lg border transition cursor-pointer ${isPinned ? 'bg-gold-tint border-gold text-gold-dark' : 'bg-white border-stone-200 text-stone-400 hover:text-crimson hover:border-crimson/40'}"
+                  title="${isPinned ? 'Remove from My Breviary Pins' : 'Pin to My Breviary Quick Reference'}"
+                  aria-label="Pin Question ${item.num}"
+                >
+                  <svg class="w-4 h-4" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                  </svg>
+                </button>
+
+                <button
+                  onclick="toggleCard('${item.id}')"
+                  class="p-2 rounded-lg bg-parchment hover:bg-parchmentDark text-crimson border border-stone-200 transition cursor-pointer"
+                  aria-expanded="${isExpanded}"
+                  aria-label="Toggle Answer for Question ${item.num}"
+                >
+                  <svg class="w-4 h-4 transform transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Accordion Answer Body -->
+            <div class="qa-answer ${isExpanded ? 'block' : 'hidden'} border-t border-stone-200/80 bg-parchment/30 px-5 sm:px-7 py-5 text-[16px] sm:text-[17px] leading-relaxed text-ink">
+              <div class="flex items-center gap-2 mb-3 pb-2 border-b border-gold/30">
+                <span class="font-cinzel text-xs font-bold uppercase tracking-widest text-crimson">Responsio Theologica, Philosophica et Pastoralis</span>
+              </div>
+              <div class="space-y-2">
+                ${displayedAnswer}
+              </div>
+
+              <!-- Authoritative Sources & Citations Box -->
+              <div class="sources-box">
+                <p class="font-cinzel text-xs font-bold uppercase tracking-wider text-crimson mb-1.5 flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 text-gold-dark shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                  </svg>
+                  Authoritative Sources &amp; Citations
+                </p>
+                <ul class="list-disc pl-5 space-y-1 font-sans text-xs text-stone-700 leading-relaxed">
+                  ${sourcesListHtml}
+                </ul>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // INTERACTIVE HANDLERS
+    // =========================================================================
+    window.toggleCard = function(id) {
+      if (expandedIds.has(id)) {
+        expandedIds.delete(id);
+      } else {
+        expandedIds.add(id);
+      }
+      renderQAs();
+    };
+
+    window.togglePin = function(id) {
+      if (pinnedIds.has(id)) {
+        pinnedIds.delete(id);
+        showToast('Removed from My Breviary Pins');
+      } else {
+        pinnedIds.add(id);
+        showToast('Saved to My Breviary Pins');
+      }
+      localStorage.setItem('vms_missionary_pins_v2', JSON.stringify(Array.from(pinnedIds)));
+      renderQAs();
+    };
+
+    window.jumpToQuestion = function(id) {
+      currentCategory = 'all';
+      currentSearch = '';
+      searchInputEl.value = '';
+      clearSearchBtn.classList.add('hidden');
+      expandedIds.add(id);
+      renderQAs();
+
+      requestAnimationFrame(() => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          el.classList.remove('pulse-highlight');
+          void el.offsetWidth;
+          el.classList.add('pulse-highlight');
+        }
+      });
+    };
+
+    // Category Tabs
+    document.querySelectorAll('.cat-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCategory = btn.dataset.cat;
+        renderQAs();
+      });
+    });
+
+    // Search Input
+    searchInputEl.addEventListener('input', (e) => {
+      currentSearch = e.target.value;
+      clearSearchBtn.classList.toggle('hidden', currentSearch.trim().length === 0);
+      renderQAs();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      currentSearch = '';
+      searchInputEl.value = '';
+      clearSearchBtn.classList.add('hidden');
+      renderQAs();
+    });
+
+    // Expand / Collapse All
+    document.getElementById('expandAllBtn').addEventListener('click', () => {
+      QA_DATABASE.forEach(q => expandedIds.add(q.id));
+      renderQAs();
+    });
+
+    document.getElementById('collapseAllBtn').addEventListener('click', () => {
+      expandedIds.clear();
+      renderQAs();
+    });
+
+    // Header Pinned Toggle
+    togglePinnedViewBtn.addEventListener('click', () => {
+      currentCategory = currentCategory === 'pinned' ? 'all' : 'pinned';
+      renderQAs();
+    });
+
+    document.getElementById('exitPinnedBtn').addEventListener('click', () => {
+      currentCategory = 'all';
+      renderQAs();
+    });
+
+    document.getElementById('resetAllFiltersBtn').addEventListener('click', () => {
+      currentSearch = '';
+      searchInputEl.value = '';
+      clearSearchBtn.classList.add('hidden');
+      currentCategory = 'all';
+      renderQAs();
+    });
+
+    // =========================================================================
+    // ENCHIRIDION DRAWER LOGIC
+    // =========================================================================
+    const enchiridionModal = document.getElementById('enchiridionModal');
+    const enchiridionBody = document.getElementById('enchiridionBody');
+
+    function openEnchiridion(tabKey = 'oath') {
+      enchiridionModal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      selectEnchiridionTab(tabKey);
+    }
+
+    function closeEnchiridion() {
+      enchiridionModal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function selectEnchiridionTab(tabKey) {
+      document.querySelectorAll('.ench-tab').forEach(t => {
+        if (t.dataset.tab === tabKey) {
+          t.classList.add('bg-crimson', 'text-white', 'font-semibold');
+          t.classList.remove('bg-white', 'text-stone-700', 'font-medium', 'border', 'border-stone-300');
+        } else {
+          t.classList.remove('bg-crimson', 'text-white', 'font-semibold');
+          t.classList.add('bg-white', 'text-stone-700', 'font-medium', 'border', 'border-stone-300');
+        }
+      });
+      enchiridionBody.innerHTML = ENCHIRIDION_DATA[tabKey] || ENCHIRIDION_DATA.oath;
+      enchiridionBody.scrollTop = 0;
+    }
+
+    document.getElementById('openEnchiridionBtn').addEventListener('click', () => openEnchiridion('oath'));
+    document.getElementById('sidebarEnchiridionTrigger').addEventListener('click', () => openEnchiridion('oath'));
+    document.getElementById('closeEnchiridionBtn').addEventListener('click', closeEnchiridion);
+    document.getElementById('modalBackdrop').addEventListener('click', closeEnchiridion);
+
+    document.querySelectorAll('.ench-tab').forEach(tabBtn => {
+      tabBtn.addEventListener('click', () => selectEnchiridionTab(tabBtn.dataset.tab));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !enchiridionModal.classList.contains('hidden')) {
+        closeEnchiridion();
+      }
+    });
+
+    // Initial Render
+    renderQAs();
+  </script>
+</body>
+</html>
