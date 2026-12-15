@@ -184,6 +184,13 @@
             <span>Enchiridion</span>
           </button>
 
+          <button id="openPietaBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer" title="Open the Pietà Prayer Book">
+            <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M12 3v18M7 8h10" />
+            </svg>
+            <span>Pietà Prayers</span>
+          </button>
+
           <button id="togglePinnedViewBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer">
             <svg class="w-4 h-4 text-gold-dark" fill="currentColor" viewBox="0 0 20 20">
               <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
@@ -500,6 +507,9 @@
         <button data-tab="horarium" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
           4. Missionary Daily Horarium
         </button>
+        <button data-tab="pieta" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          5. Pietà Prayer Book
+        </button>
       </div>
 
       <!-- Drawer Body -->
@@ -516,7 +526,7 @@
 
   <script>
     // =========================================================================
-    // ENCHIRIDION DRAWER CONTENT (4 TABS)
+    // ENCHIRIDION DRAWER CONTENT (5 TABS)
     // =========================================================================
     const ENCHIRIDION_DATA = {
       oath: `
@@ -668,6 +678,240 @@
               <span><strong>Compline, General Examen &amp; Anticipated Matins/Lauds:</strong> Examination of conscience, Act of Contrition, preparation of next morning's meditation points, and strict night silence.</span>
             </div>
           </div>
+        </div>
+      `,
+      pieta: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs space-y-4">
+          <div class="border-b border-gold/40 pb-3">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Devotional Booklet &bull; Prayers for Daily Use</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">The Pietà Prayer Book &amp; the 15 St. Bridget Prayers</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">All the prayers of the booklet, with obvious misprints corrected; its narratives are summarised. <a href="Pieta_Prayer_Book.pdf" target="_blank" rel="noopener" class="text-crimson font-semibold underline">Download the original PDF &rarr;</a></p>
+          </div>
+
+          <div class="sources-box text-sm">
+            <p class="font-sans text-[11px] font-bold uppercase tracking-wider text-crimson mb-1.5">Note for the Priest</p>
+            <p class="mb-2">The <strong>Fifteen Prayers</strong> are sound and long-loved meditations on the Passion and may be freely recommended. The <strong>promises</strong> printed with them are another matter: the Holy Office, in a <span class="italic">Monitum</span> of 28 January 1954 (AAS 46 [1954] 64), declared their supernatural origin uncertain and directed Ordinaries not to permit the publishing or reprinting of writings containing them.</p>
+            <p>Several other items in the booklet (the "Letter of Our Lady to Messina", the "True Letter of Our Saviour", the "Three Prayers" story, the St. Joseph prayer's guarantees) carry promises and indulgences of no known authentic grant. Under the 1917 Code, can. 1399 nn. 5 and 11, books giving out apocryphal indulgences or new revelations published without the canonical prescriptions fall under the general prohibition. Teach the faithful to pray these prayers <span class="latin-term">for their own sake</span>, not for guaranteed results.</p>
+          </div>
+
+          <details class="group border border-stone-200 rounded-lg" open>
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">To the Reader &bull; Dedication &bull; Purpose</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p class="text-center font-sans text-xs tracking-widest text-stone-500">C.H.G. &bull; J.M.J.</p>
+              <p>This booklet on prayer is an effort to apply the scientific method to the Truths of our Roman Catholic Faith, to obtain more grace to better serve God, drawing particularly on that gigantic source of God's Infinite Goodness and Mercy &mdash; a source virtually untapped &mdash; prophetic revelations.</p>
+              <p><strong>Dedication.</strong> The Blessed Virgin said: "You love Me and make others love Me." This revised edition of the Pietà Prayer Booklet is dedicated to the Dear Lady of Ephesus as an act of love to honour thine Assumption. "I am all thine, my Queen and Mother, and all that I have is thine."</p>
+              <p><strong>Purpose.</strong> Scripture says: "Pray without ceasing." St. Paul of the Cross wrote: "We enter on the broad road of perdition when we neglect prayer." Dr. Alexis Carrel wrote: "If you make a habit of prayer, your life will be profoundly altered." May this booklet serve as a spiritual tool for souls who wish to increase their daily prayer life, and may the Dear Angels who carried the Holy House of Loreto carry it to all who wish to pray more after reciting the daily Rosary.</p>
+              <p class="text-center italic">Most Sacred Heart of Jesus, have mercy on us.<br>Immaculate Heart of Mary, pray for us.</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">The Fifteen Prayers of St. Bridget &mdash; Introduction &amp; Promises</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p>The booklet presents these as revealed by Our Lord to St. Bridget of Sweden in the Church of St. Paul at Rome, before the crucifix sculpted by Pietro Cavallini, now above the tabernacle of the Blessed Sacrament Chapel. It states that Pope Pius IX approved the prayers on 31 May 1862, and that the Congress of Malines approved a collection containing them on 22 August 1863. The text is said to be copied from a book printed at Toulouse in 1740 by Fr. Adrien Parvilliers, S.J., Apostolic Missionary of the Holy Land.</p>
+              <p>On the revelations of St. Bridget, Pope Benedict XV is quoted: "The approbation of such revelations implies nothing more than, after mature examination, it is permissible to publish them for the benefit of the faithful. Though they don't merit the same credence as the truths of religion, one can, however, believe them out of human faith, conforming to the rules of prudence by which they are probable, and supported by sufficient motives that one might believe in them piously."</p>
+              <p>As St. Bridget for a long time wanted to know the number of blows Our Lord received in His Passion, He appeared to her and said: "I received 5480 blows on My Body. If you wish to honour them in some way, say 15 Our Fathers and 15 Hail Marys with the following prayers for a whole year. When the year is up, you will have honoured each one of My Wounds." The booklet adds that if one must miss a day for a serious reason, the total of 5480 prayers in the year suffices, and that the prayers may serve as a Way of the Cross.</p>
+              <p class="font-semibold text-crimson-dark">Promises as printed in the booklet <span class="font-normal italic text-stone-600">(see the Note above &mdash; supernatural origin declared uncertain by the Holy Office, 1954)</span>:</p>
+              <ol class="list-decimal pl-6 space-y-1 text-sm">
+                <li>I will deliver 15 souls of his lineage from Purgatory.</li>
+                <li>15 souls of his lineage will be confirmed and preserved in grace.</li>
+                <li>15 sinners of his lineage will be converted.</li>
+                <li>Whoever recites these Prayers will attain the first degree of perfection.</li>
+                <li>15 days before his death I will give him My Precious Body in order that he may escape eternal starvation; I will give him My Precious Blood to drink lest he thirst eternally.</li>
+                <li>15 days before his death he will feel a deep contrition for all his sins and will have a perfect knowledge of them.</li>
+                <li>I will place before him the sign of My Victorious Cross for his help and defence against the attacks of his enemies.</li>
+                <li>Before his death I shall come with My Dearest Beloved Mother.</li>
+                <li>I shall graciously receive his soul, and will lead it into eternal joys.</li>
+                <li>And having led it there I shall give him a special draught from the fountain of My Deity, something I will not do for those who have not recited My Prayers.</li>
+                <li>Whoever may have been living in the state of mortal sin for 30 years, but who will recite devoutly, or have the intention to recite these Prayers, the Lord will forgive him all his sins.</li>
+                <li>I shall protect him from strong temptations.</li>
+                <li>I shall preserve and guard his 5 senses.</li>
+                <li>I shall preserve him from a sudden death.</li>
+                <li>His soul will be delivered from eternal death.</li>
+                <li>He will obtain all he asks for from God and the Blessed Virgin.</li>
+                <li>If he has lived all his life doing his own will and he is to die the next day, his life will be prolonged.</li>
+                <li>Every time one recites these Prayers he gains 100 days indulgence.</li>
+                <li>He is assured of being joined to the supreme Choir of Angels.</li>
+                <li>Whoever teaches these Prayers to another will have continuous joy and merit which will endure eternally.</li>
+                <li>There where these prayers are being said or will be said in the future, God is present with His grace.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">The Fifteen Prayers (I&ndash;XV) &amp; Conclusion</summary>
+            <div class="px-4 py-3 space-y-4 text-justify">
+              <p class="text-sm italic text-stone-600">Before each prayer: one Our Father and one Hail Mary.</p>
+
+              <div><p class="font-cinzel font-bold text-crimson">First Prayer</p>
+              <p>O Jesus Christ! Eternal Sweetness to those who love Thee, joy surpassing all joy and all desire, Salvation and Hope of all sinners, Who hast proved that Thou hast no greater desire than to be among men, even assuming human nature at the fullness of time for the love of men, recall all the sufferings Thou hast endured from the instant of Thy conception, and especially during Thy Passion, as it was decreed and ordained from all eternity in the Divine plan.</p>
+              <p class="mt-2">Remember, O Lord, that during the Last Supper with Thy disciples, having washed their feet, Thou gavest them Thy Most Precious Body and Blood, and while at the same time Thou didst sweetly console them, Thou didst foretell them Thy coming Passion.</p>
+              <p class="mt-2">Remember the sadness and bitterness which Thou didst experience in Thy Soul as Thou Thyself bore witness saying: "My Soul is sorrowful even unto death."</p>
+              <p class="mt-2">Remember all the fear, anguish and pain that Thou didst suffer in Thy delicate Body before the torment of the Crucifixion, when, after having prayed three times, bathed in a sweat of blood, Thou wast betrayed by Judas, Thy disciple, arrested by the people of a nation Thou hadst chosen and elevated, accused by false witnesses, unjustly judged by three judges during the flower of Thy youth and during the solemn Paschal season.</p>
+              <p class="mt-2">Remember that Thou wast despoiled of Thy garments and clothed in those of derision; that Thy Face and Eyes were veiled, that Thou wast buffeted, crowned with thorns, a reed placed in Thy Hands, that Thou wast crushed with blows and overwhelmed with affronts and outrages.</p>
+              <p class="mt-2">In memory of all these pains and sufferings which Thou didst endure before Thy Passion on the Cross, grant me before my death true contrition, a sincere and entire confession, worthy satisfaction and the remission of all my sins. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Second Prayer</p>
+              <p>O Jesus! True liberty of angels, Paradise of delights, remember the horror and sadness which Thou didst endure when Thy enemies, like furious lions, surrounded Thee, and by thousands of insults, spits, blows, lacerations and other unheard-of cruelties, tormented Thee at will. In consideration of these torments and insulting words, I beseech Thee, O my Saviour, to deliver me from all my enemies, visible and invisible, and to bring me, under Thy protection, to the perfection of eternal salvation. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Third Prayer</p>
+              <p>O Jesus! Creator of Heaven and earth Whom nothing can encompass or limit, Thou Who dost enfold and hold all under Thy loving power, remember the very bitter pain Thou didst suffer when the Jews nailed Thy Sacred Hands and Feet to the Cross by blow after blow with big blunt nails, and not finding Thee in a pitiable enough state to satisfy their rage, they enlarged Thy Wounds, and added pain to pain, and with indescribable cruelty stretched Thy Body on the Cross, pulled Thee from all sides, thus dislocating Thy Limbs. I beg of Thee, O Jesus, by the memory of this most loving suffering of the Cross, to grant me the grace to fear Thee and to love Thee. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Fourth Prayer</p>
+              <p>O Jesus! Heavenly Physician, raised aloft on the Cross to heal our wounds with Thine, remember the bruises which Thou didst suffer and the weakness of all Thy Members which were distended to such a degree that never was there pain like unto Thine. From the crown of Thy Head to the soles of Thy Feet there was not one spot on Thy Body that was not in torment, and yet, forgetting all Thy sufferings, Thou didst not cease to pray to Thy heavenly Father for Thy enemies, saying: "Father, forgive them, for they know not what they do." Through this great Mercy, and in memory of this suffering, grant that the remembrance of Thy Most Bitter Passion may effect in us a perfect contrition and the remission of all our sins. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Fifth Prayer</p>
+              <p>O Jesus! Mirror of eternal splendour, remember the sadness which Thou experienced, when contemplating in the light of Thy Divinity the predestination of those who would be saved by the merits of Thy Sacred Passion, Thou didst see at the same time the great multitude of reprobates who would be damned for their sins, and Thou didst complain bitterly of those hopeless, lost and unfortunate sinners. Through this abyss of compassion and pity, and especially through the goodness which Thou displayed to the good thief when Thou saidst to him: "This day thou shalt be with Me in paradise," I beg of Thee, O Sweet Jesus, that at the hour of my death Thou wilt show me mercy. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Sixth Prayer</p>
+              <p>O Jesus! Beloved and most desirable King, remember the grief Thou didst suffer, when naked and like a common criminal, Thou wast fastened and raised on the Cross, when all Thy relatives and friends abandoned Thee, except Thy Beloved Mother, who remained close to Thee during Thy agony and whom Thou didst entrust to Thy faithful disciple when Thou saidst to Mary: "Woman, behold thy son!" and to St. John: "Son, behold thy Mother!" I beg of Thee, O my Saviour, by the sword of sorrow which pierced the soul of Thy holy Mother, to have compassion on me in all my afflictions and tribulations, both corporal and spiritual, and to assist me in all my trials, and especially at the hour of my death. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Seventh Prayer</p>
+              <p>O Jesus! Inexhaustible Fountain of compassion, Who by a profound gesture of love said from the Cross: "I thirst!", suffered from the thirst for the salvation of the human race. I beg of Thee, O my Saviour, to inflame in our hearts the desire to tend toward perfection in all our acts, and to extinguish in us the concupiscence of the flesh and the ardour of worldly desires. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Eighth Prayer</p>
+              <p>O Jesus! Sweetness of hearts, delight of the spirit, by the bitterness of the vinegar and gall which Thou didst taste on the Cross for love of us, grant us the grace to receive worthily Thy Precious Body and Blood during our life and at the hour of our death, that they may serve as a remedy and consolation for our souls. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Ninth Prayer</p>
+              <p>O Jesus! Royal virtue, joy of the mind, recall the pain Thou didst endure when, plunged in an ocean of bitterness at the approach of death, insulted, outraged by the Jews, Thou didst cry out in a loud voice that Thou wast abandoned by Thy Father, saying: "My God, My God, why hast Thou forsaken Me?" Through this anguish, I beg of Thee, O my Saviour, not to abandon me in the terrors and pains of my death. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Tenth Prayer</p>
+              <p>O Jesus! Who art the beginning and end of all things, life and virtue, remember that for our sakes Thou wast plunged in an abyss of suffering from the soles of Thy Feet to the crown of Thy Head. In consideration of the enormity of Thy Wounds, teach me to keep, through pure love, Thy Commandments, whose way is wide and easy for those who love Thee. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Eleventh Prayer</p>
+              <p>O Jesus! Deep abyss of mercy, I beg of Thee, in memory of Thy Wounds which penetrated to the very marrow of Thy Bones and to the depth of Thy being, to draw me, a miserable sinner, overwhelmed by my offences, away from sin, and to hide me from Thy Face justly irritated against me; hide me in Thy Wounds, until Thy anger and just indignation shall have passed away. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Twelfth Prayer</p>
+              <p>O Jesus! Mirror of Truth, symbol of unity, link of Charity, remember the multitude of wounds with which Thou wast covered from head to foot, torn and reddened by the spilling of Thy adorable Blood. O great and universal pain which Thou didst suffer in Thy virginal flesh for love of us! Sweetest Jesus! What is there that Thou couldst have done for us which Thou hast not done? May the fruit of Thy sufferings be renewed in my soul by the faithful remembrance of Thy Passion, and may Thy love increase in my heart each day, until I see Thee in eternity, Thou Who art the treasury of every real good and every joy, which I beg Thee to grant me, O sweetest Jesus, in Heaven. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Thirteenth Prayer</p>
+              <p>O Jesus! Strong Lion, Immortal and Invincible King, remember the pain which Thou didst endure when all Thy strength, both moral and physical, was entirely exhausted, Thou didst bow Thy Head, saying: "It is consummated!" Through this anguish and grief, I beg of Thee, Lord Jesus, to have mercy on me at the hour of my death, when my mind will be greatly troubled and my soul will be in anguish. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Fourteenth Prayer</p>
+              <p>O Jesus! Only Son of the Father, splendour and figure of His substance, remember the simple and humble recommendation Thou didst make of Thy Soul to Thy Eternal Father, saying: "Father, into Thy Hands I commend My Spirit!" And with Thy Body all torn, and Thy Heart broken, and the bowels of Thy mercy open to redeem us, Thou didst expire. By this precious death, I beg of Thee, O King of Saints, comfort me and help me to resist the devil, the flesh and the world, so that being dead to the world I may live for Thee alone. I beg of Thee at the hour of my death to receive me, a pilgrim and an exile returning to Thee. Amen.</p></div>
+
+              <div><p class="font-cinzel font-bold text-crimson">Fifteenth Prayer</p>
+              <p>O Jesus! True and fruitful Vine! Remember the abundant outpouring of Blood which Thou didst so generously shed from Thy Sacred Body as juice from grapes in a wine press. From Thy Side, pierced with a lance by a soldier, blood and water issued forth until there was not left in Thy Body a single drop, and finally, like a bundle of myrrh lifted to the top of the Cross, Thy delicate flesh was destroyed, the very substance of Thy Body withered, and the marrow of Thy Bones dried up. Through this bitter Passion and through the outpouring of Thy Precious Blood, I beg of Thee, O Sweet Jesus, to receive my soul when I am in my death agony. Amen.</p></div>
+
+              <div class="scholastic-quote not-italic"><p class="font-cinzel font-bold text-crimson not-italic">Conclusion</p>
+              <p>O Sweet Jesus! Pierce my heart so that my tears of penitence and love will be my bread day and night; may I be converted entirely to Thee, may my heart be Thy perpetual habitation, may my conversation be pleasing to Thee, and may the end of my life be so praiseworthy that I may merit Heaven and there, with Thy saints, praise Thee for ever. Amen.</p></div>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Ave Maris Stella &bull; Consecration to Our Lady</summary>
+            <div class="px-4 py-3 space-y-3">
+              <p class="text-justify">During a riot at Rome a mob came to the house where St. Bridget lived, and a leader spoke of burning her alive. She prayed to know whether she should flee. Our Lord told her to stay: "My power will break the malice of thy enemies; if Mine crucified Me, it is because I permitted it." Our Blessed Mother added: "Sing as a group the <span class="italic">Ave Maris Stella</span> and I'll guard you from every danger."</p>
+              <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                <div class="italic text-crimson-dark space-y-2">
+                  <p>Ave maris stella,<br>Dei Mater alma,<br>Atque semper Virgo,<br>Felix caeli porta.</p>
+                  <p>Sumens illud Ave<br>Gabrielis ore,<br>Funda nos in pace,<br>Mutans Evae nomen.</p>
+                  <p>Solve vincla reis,<br>Profer lumen caecis,<br>Mala nostra pelle,<br>Bona cuncta posce.</p>
+                  <p>Monstra te esse Matrem,<br>Sumat per te preces,<br>Qui pro nobis natus<br>Tulit esse tuus.</p>
+                  <p>Virgo singularis,<br>Inter omnes mitis,<br>Nos culpis solutos<br>Mites fac et castos.</p>
+                  <p>Vitam praesta puram,<br>Iter para tutum,<br>Ut videntes Jesum<br>Semper collaetemur.</p>
+                  <p>Sit laus Deo Patri,<br>Summo Christo decus,<br>Spiritui Sancto,<br>Tribus honor unus. Amen.</p>
+                </div>
+                <div class="space-y-2">
+                  <p>Hail, thou star of ocean,<br>Portal of the sky,<br>Ever Virgin Mother<br>Of the Lord most high.</p>
+                  <p>O! by Gabriel's Ave,<br>Uttered long ago,<br>Eva's name reversing,<br>Establish peace below.</p>
+                  <p>Break the captives' fetters,<br>Light on blindness pour,<br>All our ills expelling,<br>Every bliss implore.</p>
+                  <p>Show thyself a Mother,<br>Offer Him our sighs,<br>Who for us incarnate<br>Did not thee despise.</p>
+                  <p>Virgin of all virgins,<br>To thy shelter take us,<br>Gentlest of the gentle,<br>Chaste and gentle make us.</p>
+                  <p>Still, as on we journey,<br>Help our weak endeavour,<br>Till with thee and Jesus<br>We rejoice for ever.</p>
+                  <p>Through the highest heaven,<br>To the Almighty Three,<br>Father, Son, and Spirit,<br>One same glory be. Amen.</p>
+                </div>
+              </div>
+              <div class="scholastic-quote"><p class="font-cinzel font-bold text-crimson not-italic">To the Blessed Virgin</p>
+              <p>My Queen, my Mother, I give myself entirely to thee, and to show my devotion to thee, I consecrate to thee this day my eyes, my ears, my mouth, my heart, my whole being without reserve. Wherefore, good Mother, as I am thine own, keep me, guard me, as thy property and possession. Amen.</p>
+              <p class="text-xs not-italic text-stone-500 mt-1">Indulgence of 500 days (as printed in the booklet).</p></div>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Prayer to St. Joseph &bull; Letter of Our Lady to Messina</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p class="font-cinzel font-bold text-crimson">Prayer to St. Joseph</p>
+              <p>O St. Joseph, whose protection is so great, so strong, so prompt before the Throne of God, I place in you all my interests and desires. O St. Joseph, do assist me by your powerful intercession, and obtain for me from your Divine Son all spiritual blessings, through Jesus Christ, Our Lord; so that, having engaged here below your heavenly power, I may offer my thanksgiving and homage to the most loving of Fathers. O St. Joseph, I never weary contemplating you and Jesus asleep in your arms. I dare not approach while He reposes near your heart. Press Him in my name and kiss His fine Head for me, and ask Him to return the kiss when I draw my dying breath. St. Joseph, Patron of departing souls, pray for us. Amen.</p>
+              <p class="text-sm text-stone-600">The booklet directs it to be said on nine consecutive mornings, calls it "over 1900 years old", claims it was sent by the Pope to the Emperor Charles before battle, and attaches promises of protection from sudden death, drowning, poison, fire and defeat (with the imprimatur line of Bishop George V. Ahr of Trenton).</p>
+              <p class="font-cinzel font-bold text-crimson pt-2">Letter of the Blessed Virgin to the City of Messina</p>
+              <p>"I, Mary Virgin, servant of God, very humble Mother of Jesus Christ, Son of God, the Almighty and Eternal, to all who are in Messina, health and benediction in our Lord. You have learned by the ambassadors who have been sent to you. You received the Gospel and you acknowledged that the Son of God has become man, and has suffered the passion and death for the salvation of the world, and that He is Christ and also the true Messiah. I beseech you to persevere, promising to you, and all your posterity, to assist you in the presence of My Son."</p>
+              <p class="text-sm text-stone-600">Said to be preserved in the reliquary of the high altar at Messina; the booklet adds that great graces are given to those who carry a copy.</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Prayer for Daily Neglects &bull; Hail Mary of Gold</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p class="font-cinzel font-bold text-crimson">Prayer for Daily Neglects</p>
+              <p>Eternal Father, I offer Thee the Sacred Heart of Jesus, with all its love, all its sufferings and all its merits:</p>
+              <ol class="list-decimal pl-6 space-y-1">
+                <li>To expiate all the sins I have committed this day and during all my life. <span class="italic">Glory be&hellip;</span></li>
+                <li>To purify the good I have done badly this day and during all my life. <span class="italic">Glory be&hellip;</span></li>
+                <li>To supply for the good I ought to have done and that I have neglected this day and during all my life. <span class="italic">Glory be&hellip;</span></li>
+              </ol>
+              <p class="text-sm text-stone-600">A Poor Clare who had just died is said to have appeared to her abbess and said: "I went straight to heaven, for, by means of this prayer, recited every evening, I paid my debts." (This prayer is not meant to replace confession.)</p>
+              <p class="font-cinzel font-bold text-crimson pt-2">Hail Mary of Gold</p>
+              <p>Hail Mary, White Lily of the glorious and always serene Trinity. Hail, brilliant Rose of the Garden of heavenly delights: O you, by whom God wanted to be born, and by whose milk the King of Heaven wanted to be nourished! Nourish our souls with effusions of divine grace. Amen.</p>
+              <p class="text-sm text-stone-600">Our Lady to St. Gertrude the Great (<span class="italic">Revelations</span>, Bk. III, ch. 18): "At the hour when the soul which has thus greeted me quits the body, I'll appear to it in such splendid beauty that it will taste, to its great consolation, something of the joys of Paradise."</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Three Prayers for the Dying &bull; Act of Contrition</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p class="text-sm text-stone-600">The booklet introduces these with the story of a dying Pope comforted by a pious curate named John, who after an Our Father read the following over him; the Pope is said to have appeared afterwards in glory. The narrative attaches large promises (forgiveness of all sins, 400 years' indulgence, revelation of the hour of death) which have no authentic grant.</p>
+              <p><strong>Prayer 1.</strong> Lord Jesus Christ! Thou Son of God and Son of the Virgin Mary, God and Man, Thou Who in fear sweated blood for us on the Mount of Olives in order to bring peace, and to offer Thy Most Holy Death to God Thy Heavenly Father for the salvation of this dying person: if it be, however, that by his sins he merits eternal damnation, then may it be deflected from him. This, O Eternal Father, through Our Lord Jesus Christ, Thy Dear Son, Who liveth and reigneth in union with the Holy Ghost, now and for ever. Amen.</p>
+              <p><strong>Prayer 2.</strong> Lord Jesus Christ! Thou Who meekly died on the trunk of the Cross for us, submitting Thy Will completely to Thy Heavenly Father in order to bring peace, and to offer Thy most Holy Death to Thy Heavenly Father in order to free (<span class="italic">this person</span>) and to hide from him what he has earned with his sins; grant this, O Eternal Father, through Our Lord Jesus Christ Thy Son, Who liveth and reigneth with Thee in union with the Holy Ghost, now and for ever. Amen.</p>
+              <p><strong>Prayer 3.</strong> Lord Jesus Christ! Thou Who remained silent to speak through the mouths of the Prophets; I have drawn Thee to me through Eternal Love, which love drew Thee from Heaven into the body of the Virgin, which love drew Thee from the body of the Virgin into the valley of this needful world, which love kept Thee thirty-three years in this world; and as a sign of great love Thou hast given Thy drink; as a sign of great love Thou hast consented to be a prisoner and to be led from one judge to another; and as a sign of great love Thou hast consented to be condemned to death, and hast consented to die and to be buried, and truly to rise, and didst appear to Thy Holy Mother and all the Holy Apostles; and as a sign of great love Thou hast ascended, under Thy own strength and power, and sittest at the right hand of God Thy Heavenly Father, and Thou hast sent Thy Holy Spirit into the hearts of Thy Apostles and the hearts of all who hope and believe in Thee. Through Thy sign of Eternal Love, open Heaven today and take this dying person and all his sins into the realm of Thy Heavenly Father, that he may reign with Thee now and for ever. Amen.</p>
+              <div class="scholastic-quote"><p class="font-cinzel font-bold text-crimson not-italic">An Act of Contrition</p>
+              <p>O my God, I am heartily sorry for all my sins, because of them I deserve the eternal pains of hell, but most of all because I have offended Thee, my God, Who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to confess my sins, to do penance, to avoid the occasions of sin, and never to sin again. Amen.</p></div>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Holy Mass &bull; Holy Communion &bull; Spiritual Communion</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p><strong>Tips on Prayer.</strong> Your prayers are strongest at the Consecration in Holy Mass (the elevation of the Host and Chalice). Each time we look at the Most Blessed Sacrament our place in Heaven is raised for ever (attributed to Our Lord's revelation to St. Gertrude the Great).</p>
+              <div class="scholastic-quote"><p class="font-cinzel font-bold text-crimson not-italic">Prayer to Obtain the Grace of All the World's Masses</p>
+              <p>Eternal Father, we humbly offer Thee our poor presence and that of the whole of humanity from the beginning to the end of the world at all the Masses that ever have been or ever will be offered. We offer Thee all the pains, sufferings, prayers, sacrifices, joys and relaxations of our lives, in union with those of our dear Lord Jesus here on earth. May the Most Precious Blood of Christ, all His Blood and Wounds and Agony, save us, through the Sorrowful and Immaculate Heart of Mary. Amen.</p></div>
+              <p class="italic text-center">Dear St. Philomena, pray for us for that purity of mind and heart which leads to the perfect love of God!</p>
+              <p class="font-cinzel font-bold text-crimson pt-1">Graces Derived from Assisting at Holy Mass</p>
+              <ol class="list-decimal pl-6 space-y-1 text-sm">
+                <li>The Mass is Calvary continued.</li>
+                <li>Every Mass is worth as much as the sacrifice of Our Lord's life, sufferings and death.</li>
+                <li>Holy Mass is the most powerful atonement for your sins.</li>
+                <li>At the hour of death the Masses you have heard will be your greatest consolation.</li>
+                <li>Every Mass will go with you to judgment and plead for pardon.</li>
+                <li>At Mass you can diminish more or less the temporal punishment due to your sins, according to your fervour.</li>
+                <li>Assisting devoutly at Holy Mass you render to the sacred Humanity of Our Lord the greatest homage.</li>
+                <li>He supplies for many of your negligences and omissions.</li>
+                <li>He forgives the venial sins which you have not confessed. The power of Satan over you is diminished.</li>
+                <li>You afford the souls in Purgatory the greatest possible relief.</li>
+                <li>One Mass heard during life will be of more benefit to you than many heard for you after your death.</li>
+                <li>You are preserved from dangers and misfortunes which otherwise might have befallen you. You shorten your Purgatory.</li>
+                <li>Every Mass wins for you a higher degree of glory in Heaven.</li>
+                <li>You receive the priest's blessing, which Our Lord ratifies in Heaven.</li>
+                <li>You kneel amidst a multitude of holy angels, who are present at the adorable Sacrifice with reverential awe.</li>
+                <li>You are blessed in your temporal goods and affairs.</li>
+              </ol>
+              <p class="text-center font-sans text-xs font-bold uppercase tracking-wider text-crimson">Pray for priests that they may offer the Mass with holy love and reverence.</p>
+              <p class="font-cinzel font-bold text-crimson pt-1">Holy Communion</p>
+              <p>Each time we receive Holy Communion worthily, our venial sins are forgiven. Christ revealed to St. Gertrude the Great that each time one person receives Holy Communion, something good happens to every being in Heaven, on earth and in Purgatory. The Curé of Ars said that a Communion well received is worth more than 20,000 francs given to the poor.</p>
+              <p class="font-cinzel font-bold text-crimson pt-1">Spiritual Communion</p>
+              <p>The value of a spiritual Communion well made is enormous; we can and should make one frequently. Simply think on Jesus, how much He loves us and how much we love Him; then ask Our Blessed Mother to ask her Divine Son to come into our hearts. We can offer these Communions for the interests of the Sorrowful and Immaculate Heart of Mary, noting our special intention.</p>
+              <p class="italic">After Holy Communion (revelation to Gabrielle Bossis): "Most Sacred Heart of Jesus, may the whole world burn with love for Thee!"</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">"A True Letter of Our Saviour" &mdash; The Drops of Blood</summary>
+            <div class="px-4 py-3 space-y-3 text-justify">
+              <p class="text-sm text-stone-600">Presented in the booklet as a letter found in the Holy Sepulchre and revealed to St. Elizabeth of Hungary, St. Matilda and St. Bridget. Its promises (freedom from Purgatory, plenary remission, protection for four generations) and its numerical "revelations" are of no authentic origin; the devotion it proposes may be kept on its own merits.</p>
+              <p><strong>The practice:</strong> for three years, each day, say two Our Fathers, two Hail Marys and two Glory Be's in honour of the drops of Blood Our Lord shed on His way to Calvary.</p>
+              <p>The letter also exhorts the faithful to keep holy the Sunday: "He gave you six days in which to work and one for rest and devotion, and to tender your help to the poor and assist the Church."</p>
+            </div>
+          </details>
         </div>
       `
     };
@@ -1765,6 +2009,7 @@
 
     document.getElementById('openEnchiridionBtn').addEventListener('click', () => openEnchiridion('oath'));
     document.getElementById('sidebarEnchiridionTrigger').addEventListener('click', () => openEnchiridion('oath'));
+    document.getElementById('openPietaBtn').addEventListener('click', () => openEnchiridion('pieta'));
     document.getElementById('closeEnchiridionBtn').addEventListener('click', closeEnchiridion);
     document.getElementById('modalBackdrop').addEventListener('click', closeEnchiridion);
 
