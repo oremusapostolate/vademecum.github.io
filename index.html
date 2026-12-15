@@ -191,6 +191,13 @@
             <span>Pietà Prayers</span>
           </button>
 
+          <button id="openBridget12Btn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer" title="Open the Seven Prayers of St. Bridget (12 Years)">
+            <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M12 3v18M7 8h10" />
+            </svg>
+            <span>St. Bridget 12-Year</span>
+          </button>
+
           <button id="togglePinnedViewBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer">
             <svg class="w-4 h-4 text-gold-dark" fill="currentColor" viewBox="0 0 20 20">
               <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
@@ -2075,6 +2082,7 @@
     document.getElementById('openEnchiridionBtn').addEventListener('click', () => openEnchiridion('oath'));
     document.getElementById('sidebarEnchiridionTrigger').addEventListener('click', () => openEnchiridion('oath'));
     document.getElementById('openPietaBtn').addEventListener('click', () => openEnchiridion('pieta'));
+    document.getElementById('openBridget12Btn').addEventListener('click', () => openEnchiridion('bridget12'));
     document.getElementById('closeEnchiridionBtn').addEventListener('click', closeEnchiridion);
     document.getElementById('modalBackdrop').addEventListener('click', closeEnchiridion);
 
