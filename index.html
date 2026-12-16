@@ -198,6 +198,13 @@
             <span>St. Bridget 12-Year</span>
           </button>
 
+          <button id="openConcordanceBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer" title="Open the Doctrinal Concordance of the Bible">
+            <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a2 2 0 012-2h12v16H6a2 2 0 00-2 2V5zm0 14a2 2 0 012-2h12" />
+            </svg>
+            <span>Bible Concordance</span>
+          </button>
+
           <button id="togglePinnedViewBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer">
             <svg class="w-4 h-4 text-gold-dark" fill="currentColor" viewBox="0 0 20 20">
               <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
@@ -519,6 +526,9 @@
         </button>
         <button data-tab="bridget12" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
           6. St. Bridget 12-Year Prayers
+        </button>
+        <button data-tab="concordance" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          7. Doctrinal Concordance
         </button>
       </div>
 
@@ -1009,6 +1019,345 @@
 
               <div><p class="font-cinzel font-bold text-crimson">7th Prayer &mdash; The Piercing of Jesus' Side</p>
               <p>Eternal Father, accept as worthy, for the needs of the Holy Church and as atonement for the sins of all Mankind, the Precious Blood and Water which poured forth from the Wound of Jesus' Divine Heart. Be gracious and merciful toward us. Blood of Christ, the last precious content of His Holy Heart, wash me of all my and others' guilt of sin! Water from the Side of Christ, wash me clean of all punishments for sin and extinguish the flames of Purgatory for me and for all the Poor Souls. Amen.</p></div>
+            </div>
+          </details>
+        </div>
+      `,
+      concordance: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs space-y-4">
+          <div class="border-b border-gold/40 pb-3">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Apologetics &bull; Scripture Proof-Texts by Topic</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">Doctrinal Concordance of the Bible</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">Arranged from the StayCatholic.com pamphlet, sorted by topic, with its citation errors corrected. References follow modern numbering.</p>
+          </div>
+
+          <div class="sources-box text-sm">
+            <p class="font-sans text-[11px] font-bold uppercase tracking-wider text-crimson mb-1.5">How to Use</p>
+            <p class="mb-2">Quote the texts in full from the <strong>Douay-Rheims (Challoner)</strong>, using its names and numbering: 1&ndash;2 Samuel = 1&ndash;2 Kings; 1&ndash;2 Kings = 3&ndash;4 Kings; 1&ndash;2 Chronicles = 1&ndash;2 Paralipomenon; Isaias, Jeremias, Osee, Micheas, Malachias, Machabees, Apocalypse.</p>
+            <p>Verses marked <span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span> are those raised against the doctrine. Answer in this order: the objection, what the text says in its context, then the positive Catholic texts.</p>
+          </div>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">1. The Bible Alone?</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> 2 Timothy 3:16-17 &mdash; Scripture is profitable for teaching, that the man of God may be complete. <br><span class="font-semibold text-gold-dark">Reply:</span> "profitable" is not "sufficient"; in context (3:14-15) Paul also appeals to what Timothy learned from him by word.</li>
+                <li>1 Timothy 3:15 &mdash; The Church (not the Bible) is the pillar and foundation of truth.</li>
+                <li>Acts 8:26-35 &mdash; The eunuch needs a guide to understand the Scriptures.</li>
+                <li>Acts 2:42 &mdash; The early Church followed apostolic teaching (no New Testament or printing press yet).</li>
+                <li>2 Peter 1:20 &mdash; No prophecy of Scripture is a matter of one's own interpretation.</li>
+                <li>2 Peter 3:16 &mdash; The ignorant and unstable twist Scripture to their own destruction.</li>
+                <li>Proverbs 3:5 &mdash; Do not rely on your own insight.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">2. Justification (faith and works)</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Romans 1:17 &mdash; The just shall live by faith.</li>
+                <li>Galatians 5:6 &mdash; Faith working through love.</li>
+                <li>2 John 6 &mdash; Love is walking according to His commandments.</li>
+                <li>Romans 12:9-13 &mdash; Genuine love: hold fast to what is good.</li>
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Acts 16:30-31 &mdash; Believe in the Lord Jesus and you will be saved. <br><span class="font-semibold text-gold-dark">Reply:</span> read on to 16:33 &mdash; the same jailer is baptized at once with his household.</li>
+                <li>Mark 10:17, 19-21 &mdash; "What must I do?" Keep the commandments.</li>
+                <li>1 John 2:3-5 &mdash; He who says "I know Him" but disobeys His commandments is a liar.</li>
+                <li>Revelation 20:12; 2 Corinthians 5:10; Romans 2:6-8; 1 Peter 1:17 &mdash; We are judged by our deeds.</li>
+                <li>Romans 2:13 &mdash; The doers of the law, not the hearers, will be justified.</li>
+                <li>James 2:14-26 &mdash; Faith without works is dead (2:24: not by faith only).</li>
+                <li>Matthew 25:31-46 &mdash; The saved are those who fed the hungry and clothed the naked.</li>
+                <li>Matthew 25:40 &mdash; What you do (or refuse) to the least, you do to Christ.</li>
+                <li>John 14:6 &mdash; Jesus is the only way to salvation.</li>
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Ephesians 2:8-9 &mdash; Saved by grace, not by works. <br><span class="font-semibold text-gold-dark">Reply:</span> Catholics agree salvation is by grace; the good works that merit are themselves done by grace (2:10, and the texts below), not works of our own apart from grace.</li>
+                <li>Hebrews 4:15-16 &mdash; God gives grace in time of need.</li>
+                <li>Romans 1:5 &mdash; Grace brings about the obedience of faith.</li>
+                <li>1 Corinthians 10:13 &mdash; No temptation is too great; grace provides the way out.</li>
+                <li>1 Corinthians 12:3 &mdash; No one can say "Jesus is Lord" except by the Holy Spirit.</li>
+                <li>Philippians 4:13 &mdash; I can do all things in Him (works done by grace are not "our" works).</li>
+                <li>Matthew 7:21 &mdash; Only those who do the will of the Father will enter the kingdom.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">3. "Have You Been Saved?"</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Ephesians 2:5-8; 2 Timothy 1:9 &mdash; I have been saved.</li>
+                <li>Philippians 2:12; 1 Peter 1:9 &mdash; I am being saved (work out your salvation).</li>
+                <li>Matthew 10:22; 24:13; Titus 3:5-7; Philippians 3:11-14 &mdash; I hope to be saved (he who endures to the end).</li>
+                <li>1 Corinthians 9:25-27; Romans 11:22; Hebrews 10:26; 2 John 8; Hebrews 6:4-8 &mdash; Salvation can be lost.</li>
+                <li>2 Peter 3:9 &mdash; Repent or perish.</li>
+                <li>1 Corinthians 4:2-5 &mdash; Even Paul does not claim to be judged justified yet.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">4. Baptism regenerates</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>John 3:5 &mdash; Unless born of water and the Spirit, one cannot enter the kingdom.</li>
+                <li>Acts 2:38 &mdash; Repent and be baptized for the forgiveness of your sins.</li>
+                <li>Titus 3:5 &mdash; Saved by the washing of regeneration.</li>
+                <li>Acts 22:16 &mdash; Be baptized and wash away your sins.</li>
+                <li>Romans 6:4 &mdash; Baptized into Christ's death, that we might walk in newness of life.</li>
+                <li>1 Peter 3:21 &mdash; Baptism now saves you.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">5. Infant Baptism</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Colossians 2:11-12 &mdash; Baptism is the circumcision of Christ (replaces circumcision).</li>
+                <li>Genesis 17:12 &mdash; Circumcision was given on the eighth day after birth.</li>
+                <li>Mark 10:14 &mdash; Let the children come to Me; children can receive spiritual benefits.</li>
+                <li>Luke 18:15 &mdash; They were bringing even infants to Him.</li>
+                <li>Acts 16:15 &mdash; Lydia baptized with her household.</li>
+                <li>Acts 16:33 &mdash; The jailer baptized with all his family.</li>
+                <li>1 Corinthians 1:16 &mdash; Paul baptized the household of Stephanas.</li>
+                <li>Acts 2:38-39 &mdash; The promise is to you and to your children.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">6. The Mass (sacrifice)</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Malachi 1:11 &mdash; A pure offering offered in every place among the nations.</li>
+                <li>Matthew 26:26 &mdash; At the Last Supper Jesus took bread, blessed, broke and gave it.</li>
+                <li>Acts 2:42 &mdash; They devoted themselves to the Apostles' teaching and the breaking of bread.</li>
+                <li>Acts 2:46 &mdash; They attended the Temple (Liturgy of the Word) and broke bread in homes (Liturgy of the Eucharist).</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">7. Real Presence in the Eucharist</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Exodus 12:8, 46; Leviticus 6:24-26 &mdash; Under the Old Covenant the sacrificial lamb was eaten.</li>
+                <li>1 Corinthians 5:7 &mdash; Christ our Pasch is sacrificed (the Lamb of the New Covenant).</li>
+                <li>John 6:53 &mdash; Under the New Covenant the Lamb must also be eaten.</li>
+                <li>John 6:35-71 &mdash; The Eucharist promised (Bread of Life discourse).</li>
+                <li>John 6:35, 48, 51 &mdash; "I am the Bread of Life."</li>
+                <li>John 6:51-57 &mdash; "The bread that I will give is My flesh" (note the shift to <em>trogo</em>, "gnaw/chew", in 6:54-58).</li>
+                <li>John 6:66 &mdash; Many disciples left, taking Him literally, and He did not correct them.</li>
+                <li>Isaiah 49:26; Micah 3:3 &mdash; To "eat someone's flesh" figuratively meant to do them harm, so a symbolic reading makes no sense.</li>
+                <li>Matthew 26:26-28 &mdash; "This is My body … this is My blood."</li>
+                <li>1 Corinthians 10:16 &mdash; The cup and bread are a participation in the body and blood of Christ.</li>
+                <li>1 Corinthians 11:27-29 &mdash; Receiving unworthily is guilt against the body and blood of the Lord.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">8. Confession / Reconciliation</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Mark 2:5-10 &mdash; Jesus forgives sins (the Son of Man has power on earth).</li>
+                <li>John 20:21 &mdash; "As the Father has sent Me, so I send you."</li>
+                <li>2 Corinthians 5:18 &mdash; Christ gave us the ministry of reconciliation.</li>
+                <li>John 20:23 &mdash; Whose sins you (the Apostles and their successors) forgive are forgiven; whose you retain are retained. Retaining requires hearing the sins.</li>
+                <li>Matthew 6:15 &mdash; Ordinary believers may not withhold forgiveness, so the power to retain belongs to an office.</li>
+                <li>Romans 2:4; Acts 3:19 &mdash; Repentance is needed for forgiveness.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">9. Purgatory</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Numbers 20:12 &mdash; Moses and Aaron, though forgiven, are still punished.</li>
+                <li>2 Samuel 12:13-14 &mdash; David, though forgiven, is still punished (temporal punishment).</li>
+                <li>1 John 5:16-17 &mdash; There is sin that is not deadly.</li>
+                <li>Revelation 21:27 &mdash; Nothing unclean shall enter heaven.</li>
+                <li>Hebrews 12:23 &mdash; The spirits of the just made perfect.</li>
+                <li>Matthew 12:36 &mdash; Men will give account for every idle word.</li>
+                <li>Matthew 12:32 &mdash; (supporting) Sin not forgiven "in this world or in the world to come."</li>
+                <li>Matthew 18:23-35 (cf. 5:25-26) &mdash; Kept in prison until the debt is paid.</li>
+                <li>1 Corinthians 3:11-15 &mdash; Fire will test each one's work; he will be saved, yet so as by fire.</li>
+                <li>Luke 12:41-48 &mdash; Different degrees of punishment after death.</li>
+                <li>2 Maccabees 12:42-46 &mdash; Prayer for the dead that they might be loosed from sin.</li>
+                <li>2 Timothy 1:16-18 &mdash; Paul prays for his (apparently dead) friend Onesiphorus.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">10. Praying to the Saints</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Deuteronomy 18:10-11 &mdash; Consulting the dead is forbidden. <br><span class="font-semibold text-gold-dark">Reply:</span> 1 Samuel 28:3-14 shows what that is &mdash; conjuring the dead for information (necromancy), not asking for their prayers.</li>
+                <li>1 Corinthians 12:13; Romans 12:5; Colossians 1:18 &mdash; One body, members of one another, Christ the head.</li>
+                <li>Romans 8:35-39 &mdash; Death cannot separate us from Christ (nor from His body).</li>
+                <li>1 Corinthians 12:26; Galatians 6:2 &mdash; If one member suffers, all suffer; bear one another's burdens.</li>
+                <li>James 5:16 &mdash; Pray for one another; the prayer of the righteous has great power.</li>
+                <li>Luke 15:7, 10 &mdash; Those in heaven know and care about us.</li>
+                <li>Revelation 4:8 &mdash; Those in heaven pray without ceasing.</li>
+                <li>Matthew 18:10 &mdash; The angels watch over us.</li>
+                <li>Revelation 5:8; 8:3-4 &mdash; The elders and angels present the prayers of the saints to God.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">11. Mary Ever-Virgin</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Matthew 1:25 &mdash; Joseph knew her not <em>until</em> she bore a son. <br><span class="font-semibold text-gold-dark">Reply:</span> "until" (<em>heos</em>) says nothing about afterwards &mdash; e.g. Luke 1:80; 2 Samuel 6:23; Matthew 28:20.</li>
+                <li>Matthew 13:55 &mdash; "His brethren James and Joseph and Simon and Jude"; but Matthew 27:56 makes James and Joseph sons of another Mary, and John 19:25 names her as wife of Clopas.</li>
+                <li>Matthew 28:10, 16 &mdash; "Tell My brethren" &mdash; and the eleven disciples go: "brethren" is used broadly.</li>
+                <li>Mark 6:3 &mdash; Jesus is called <em>the</em> son of Mary, not <em>a</em> son of Mary.</li>
+                <li>John 19:26-27 &mdash; Jesus entrusts His mother to John, which He would not need to do if she had other sons.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">12. The Immaculate Conception</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Genesis 3:15 &mdash; Enmity between the serpent and the woman (total enmity, impossible if she had sinned).</li>
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Romans 3:23 &mdash; All have sinned. <br><span class="font-semibold text-gold-dark">Reply:</span> Paul's point is that Jew and Gentile are alike; infants and Christ are also exceptions to "all" committing sin.</li>
+                <li>Luke 1:28 &mdash; "Full of grace" (<em>kecharitomene</em>, a perfect participle: grace completed in the past and lasting).</li>
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Luke 1:47 &mdash; "God my Saviour." <br><span class="font-semibold text-gold-dark">Reply:</span> yes &mdash; God saved her by preserving her from sin.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">13. The Assumption</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>2 Kings 2:1-13 &mdash; Elijah is taken up into heaven.</li>
+                <li>Hebrews 11:5 (Genesis 5:24) &mdash; Enoch is taken up.</li>
+                <li>John 5:28-29 &mdash; The righteous will rise bodily; Mary receives it first.</li>
+                <li>(supporting) Revelation 11:19&ndash;12:1 &mdash; The Ark seen in heaven, then the Woman clothed with the sun.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">14. Statues and Images</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li><strong><span class="text-crimson-dark font-sans text-[11px] font-bold uppercase tracking-wider">Objection</span></strong> Exodus 20:4-5 &mdash; No graven image to bow down to and serve. <br><span class="font-semibold text-gold-dark">Reply:</span> the forbidding is of idols that are worshipped, as the texts below show: God Himself commands images.</li>
+                <li>Exodus 25:18 &mdash; Make two cherubim of gold for the Ark.</li>
+                <li>Exodus 26:1, 31 &mdash; Cherubim woven on the curtains and the veil.</li>
+                <li>Numbers 21:8-9 &mdash; God orders the bronze serpent made (cf. John 3:14).</li>
+                <li>1 Kings 6:23, 29, 35 &mdash; The Temple had carved cherubim, palms and flowers.</li>
+                <li>1 Kings 7:25, 29 &mdash; Bronze oxen and lions in the Temple.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">15. Relics</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>2 Kings 13:20-21 &mdash; A dead man revives on touching Elisha's bones.</li>
+                <li>Matthew 9:20-22 &mdash; A woman is healed by touching Jesus' garment.</li>
+                <li>Acts 19:11-12 &mdash; Handkerchiefs and aprons that touched Paul heal the sick.</li>
+                <li>(supporting) Acts 5:15 &mdash; Even Peter's shadow.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">16. The Trinity</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Genesis 1:26-27 &mdash; "Let <em>us</em> make man in <em>our</em> image."</li>
+                <li>Genesis 18:1-2 &mdash; The Lord appeared to Abraham … and he saw three men.</li>
+                <li>Matthew 28:19 &mdash; In the <em>name</em> (singular) of the Father, Son and Holy Spirit.</li>
+                <li>2 Corinthians 13:14 &mdash; The grace of Jesus, the love of God, the fellowship of the Holy Spirit.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">17. Jesus is God</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Isaiah 9:6 &mdash; He shall be called … Mighty God.</li>
+                <li>John 1:1 &mdash; The Word was God.</li>
+                <li>John 8:58 &mdash; "Before Abraham was, I AM" (Exodus 3:14).</li>
+                <li>John 10:30-33 &mdash; "I and the Father are one" (they take up stones for blasphemy).</li>
+                <li>John 10:38 &mdash; The Father is in Me and I in the Father.</li>
+                <li>John 14:9 &mdash; He who sees Me sees the Father.</li>
+                <li>John 20:28 &mdash; Jesus accepts Thomas's "My Lord and my God."</li>
+                <li>Colossians 2:9 &mdash; In Him dwells the fullness of the Godhead bodily.</li>
+                <li>Titus 2:13 &mdash; Our great God and Saviour Jesus Christ.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">18. The Holy Spirit is God</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Acts 5:3-4 &mdash; Lying to the Holy Spirit is lying to God.</li>
+                <li>2 Corinthians 3:17-18 &mdash; The Lord is the Spirit.</li>
+                <li>Hebrews 3:7-9 &mdash; The Holy Spirit speaks as the God of Israel.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">19. The Holy Spirit is a Person, not a force</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>John 14:26 &mdash; He will teach you all things.</li>
+                <li>Acts 13:2 &mdash; "Set apart for <em>Me</em> Barnabas and Saul."</li>
+                <li>Romans 8:26-27 &mdash; The Spirit intercedes for the saints.</li>
+                <li>1 Corinthians 2:11 &mdash; Only the Spirit comprehends the thoughts of God.</li>
+                <li>1 Corinthians 12:11 &mdash; He apportions to each as He wills.</li>
+                <li>Ephesians 4:30 &mdash; Do not grieve the Holy Spirit.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">20. Divorce and Remarriage</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Malachi 2:14-16 &mdash; "I hate divorce," says the Lord.</li>
+                <li>Matthew 5:31-32 &mdash; Whoever marries a divorced woman commits adultery.</li>
+                <li>Matthew 19:9; Mark 10:10-12 &mdash; Whoever divorces and marries another commits adultery.</li>
+                <li>Luke 16:18 &mdash; Divorce and remarriage is adultery.</li>
+                <li>Romans 7:2-3 &mdash; A wife is bound to her husband for life.</li>
+                <li>1 Corinthians 7:10-11 &mdash; If separated, remain unmarried or be reconciled.</li>
+                <li><span class="font-semibold text-gold-dark">Expect the objection</span> from the "except for fornication" clause (Matthew 5:32; 19:9). The Catholic reply: <em>porneia</em> means an unlawful (invalid) union, not adultery in a true marriage; Mark, Luke and Paul give no exception; separation is allowed but not remarriage (1 Corinthians 7:11). (For the canonical side see the 1917 Code, cann. 1118 &amp; 1128&ndash;1132.)</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">21. The Church</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>Matthew 16:18 &mdash; The gates of hell shall not prevail against it.</li>
+                <li>Matthew 28:20 &mdash; I am with you always.</li>
+                <li>John 16:13 &mdash; The Spirit will guide you into all truth.</li>
+                <li>1 Timothy 3:15 &mdash; The Church is the pillar and foundation of truth.</li>
+                <li>Matthew 18:17-18 &mdash; If he will not hear the Church, treat him as a heathen.</li>
+                <li>Matthew 28:18-20 &mdash; The Church's authority is Christ's authority.</li>
+                <li>1 John 4:6 &mdash; He who knows God hears us.</li>
+                <li>Luke 10:16 &mdash; He who rejects you rejects Me.</li>
+                <li>Matthew 16:19; 18:18 &mdash; The power to bind and loose (to legislate).</li>
+                <li>Acts 15:28 &mdash; "It seemed good to the Holy Spirit and to us."</li>
+                <li>Acts 15:6-29 &mdash; Apostles and elders settle disputes authoritatively in council.</li>
+                <li>Acts 16:4 &mdash; The faithful are to keep the decrees of the Apostles and elders.</li>
+                <li>Acts 1:20-26 &mdash; The Apostles choose a successor (bishopric, <em>episkopē</em>).</li>
+                <li>Titus 1:5 &mdash; Bishops appoint presbyters (priests) in every city.</li>
+                <li>1 Peter 5:5; Hebrews 13:17 &mdash; Be subject to the elders; obey your leaders.</li>
+                <li>1 Corinthians 1:10; Ephesians 4:4-5 &mdash; No divisions; one body, one Lord, one faith, one baptism.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">22. The Pope / Infallibility</summary>
+            <div class="px-4 py-3">
+              <ul class="list-disc pl-6 space-y-1.5">
+                <li>John 1:42 &mdash; Simon is named Cephas (Rock).</li>
+                <li>1 Corinthians 1:12; 3:22; 9:5; 15:5; Galatians 2:9, 11, 14 &mdash; Paul calls Peter "Cephas."</li>
+                <li>Matthew 16:18 &mdash; On this rock I will build My Church.</li>
+                <li>Matthew 16:19 &mdash; The keys of the kingdom (cf. Isaiah 22:22, the royal steward); the power to bind and loose.</li>
+                <li>Luke 22:31-32 &mdash; I have prayed that your faith fail not; strengthen your brethren.</li>
+                <li>John 21:15-17 &mdash; Feed My sheep.</li>
+                <li>Acts 1:15-26 &mdash; Peter presides over the election of Matthias.</li>
+                <li>Acts 2:14-42 &mdash; Peter preaches the first sermon at Pentecost.</li>
+                <li>Acts 3:6-8 &mdash; Peter works the first miracle after Pentecost.</li>
+                <li>Acts 5:1-11 &mdash; Peter pronounces the first judgment (Ananias and Sapphira).</li>
+                <li>Acts 10:9-16, 44-48 &mdash; It is revealed to Peter that Gentiles may enter; he baptizes the first Gentiles.</li>
+                <li>Matthew 10:2-4; Mark 3:16-19; Luke 6:14-16; Acts 1:13 &mdash; Peter is always listed first (Matthew 10:2: "first, Simon").</li>
+              </ul>
             </div>
           </details>
         </div>
@@ -2110,6 +2459,7 @@
     document.getElementById('sidebarEnchiridionTrigger').addEventListener('click', () => openEnchiridion('oath'));
     document.getElementById('openPietaBtn').addEventListener('click', () => openEnchiridion('pieta'));
     document.getElementById('openBridget12Btn').addEventListener('click', () => openEnchiridion('bridget12'));
+    document.getElementById('openConcordanceBtn').addEventListener('click', () => openEnchiridion('concordance'));
     document.getElementById('closeEnchiridionBtn').addEventListener('click', closeEnchiridion);
     document.getElementById('modalBackdrop').addEventListener('click', closeEnchiridion);
 
