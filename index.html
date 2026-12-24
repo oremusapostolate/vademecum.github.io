@@ -205,6 +205,13 @@
             <span>Bible Concordance</span>
           </button>
 
+          <button id="openLiturgyBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer" title="Open Liturgy &amp; Blessings">
+            <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M9 5h6M6 22V12a6 6 0 0112 0v10M4 22h16" />
+            </svg>
+            <span>Liturgy &amp; Blessings</span>
+          </button>
+
           <button id="togglePinnedViewBtn" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-gold-tint hover:bg-gold/20 text-crimson-dark font-sans text-xs font-semibold border border-gold/60 transition cursor-pointer">
             <svg class="w-4 h-4 text-gold-dark" fill="currentColor" viewBox="0 0 20 20">
               <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" />
@@ -529,6 +536,9 @@
         </button>
         <button data-tab="concordance" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
           7. Doctrinal Concordance
+        </button>
+        <button data-tab="liturgy" class="ench-tab px-3 py-1.5 rounded-md font-medium bg-white text-stone-700 border border-stone-300 cursor-pointer whitespace-nowrap">
+          8. Liturgy &amp; Blessings
         </button>
       </div>
 
@@ -1376,6 +1386,79 @@
                 <li>Acts 5:1-11 &mdash; Peter pronounces the first judgment (Ananias and Sapphira).</li>
                 <li>Acts 10:9-16, 44-48 &mdash; It is revealed to Peter that Gentiles may enter; he baptizes the first Gentiles.</li>
                 <li>Matthew 10:2-4; Mark 3:16-19; Luke 6:14-16; Acts 1:13 &mdash; Peter is always listed first (Matthew 10:2: "first, Simon").</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      `,
+      liturgy: `
+        <div class="bg-white p-5 sm:p-6 rounded-xl border border-stone-200 shadow-xs space-y-4">
+          <div class="border-b border-gold/40 pb-3">
+            <span class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Ex Rituali Romano &bull; Liturgical Instructions</span>
+            <h3 class="font-cinzel text-xl font-bold text-crimson mt-1">Liturgy &amp; Blessings</h3>
+            <p class="text-xs text-stone-500 font-sans mt-1">Traditional rites and blessings for the missionary priest, Latin with English.</p>
+          </div>
+
+          <p class="font-cinzel text-lg font-bold text-crimson-dark pt-1">Christmas &bull; Benedictio Præsepii et Imaginis Jesu Christi</p>
+          <p class="text-sm italic text-stone-600 -mt-2">Traditional Latin Blessing of the Crib and of the Infant Jesus</p>
+
+          <details class="group border border-stone-200 rounded-lg" open>
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">I. Benedictio Præsepii &mdash; Blessing of the Crib</summary>
+            <div class="px-4 py-4 space-y-4 text-[17px] leading-relaxed">
+              <p class="italic text-crimson-dark text-sm">The priest wears a white cope (or surplice and white stole). If the blessing is given before Midnight Mass, the Infant Jesus is kept apart and placed in the manger at the end of the rite.</p>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Latin</p><p><span class="text-crimson font-bold">℣.</span> Adjutórium nostrum in nómine Dómini.<br><span class="text-crimson font-bold">℟.</span> Qui fecit cælum et terram.<br><span class="text-crimson font-bold">℣.</span> Dóminus vobíscum.<br><span class="text-crimson font-bold">℟.</span> Et cum spíritu tuo.</p></div>
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">English</p><p><span class="text-crimson font-bold">℣.</span> Our help is in the name of the Lord.<br><span class="text-crimson font-bold">℟.</span> Who made heaven and earth.<br><span class="text-crimson font-bold">℣.</span> The Lord be with you.<br><span class="text-crimson font-bold">℟.</span> And with thy spirit.</p></div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Latin</p><p><strong>Orémus.</strong></p><p>Deus, qui Unigénitum Fílium tuum, Dóminum nostrum Jesum Christum, hodie in betlehemítico stábulo nascitúrum voluísti, et in præsépio reclinári: bene<span class="text-crimson">✠</span>dic, quǽsumus, hoc præsépium; ut, qui devóte illud inspéxerint, ad cæléstis Patris amórem exciténtur, et ad ætérna gáudia perveníre mereántur. Per eúmdem Christum Dóminum nostrum.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">English</p><p><strong>Let us pray.</strong></p><p>O God, who didst will that Thine only-begotten Son, our Lord Jesus Christ, should be born this day in a stable at Bethlehem and laid in a manger: bless<span class="text-crimson">✠</span>, we beseech Thee, this crib, that all who devoutly look upon it may be stirred to the love of our heavenly Father and may deserve to attain to eternal joys. Through the same Christ our Lord.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+              </div>
+              <p class="italic text-crimson-dark text-sm">The crib is sprinkled with holy water and incensed.</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">II. Benedictio Imaginis D.N. Jesu Christi &mdash; Blessing of the Infant Jesus</summary>
+            <div class="px-4 py-4 space-y-4 text-[17px] leading-relaxed">
+              <p class="italic text-crimson-dark text-sm">Adapted from the Rituale Romanum, Tit. VIII, Cap. 25.</p>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Latin</p><p><span class="text-crimson font-bold">℣.</span> Adjutórium nostrum in nómine Dómini.<br><span class="text-crimson font-bold">℟.</span> Qui fecit cælum et terram.<br><span class="text-crimson font-bold">℣.</span> Dóminus vobíscum.<br><span class="text-crimson font-bold">℟.</span> Et cum spíritu tuo.</p></div>
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">English</p><p><span class="text-crimson font-bold">℣.</span> Our help is in the name of the Lord.<br><span class="text-crimson font-bold">℟.</span> Who made heaven and earth.<br><span class="text-crimson font-bold">℣.</span> The Lord be with you.<br><span class="text-crimson font-bold">℟.</span> And with thy spirit.</p></div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Latin</p><p><strong>Orémus.</strong></p><p>Omnípotens sempitérne Deus, qui Sanctórum tuórum imágines sculpi aut pingi non réprobas, ut, quotíes illas óculis córporis intuémur, totíes eórum actus et sanctitátem ad imitándum memóriæ óculis meditémur: hanc, quǽsumus, imáginem in honórem et memóriam Unigéniti Fílii tui Dómini nostri Jesu Christi adaptátam bene<span class="text-crimson">✠</span>dícere, et sancti<span class="text-crimson">✠</span>ficáre dignéris; et præsta, ut quicúmque coram illa Unigénitum Fílium tuum supplíciter cólere et honoráre studúerit, illíus méritis et obténtu a te grátiam in præsénti, et ætérnam glóriam obtíneat in futúrum. Per eúmdem Christum Dóminum nostrum.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">English</p><p><strong>Let us pray.</strong></p><p>Almighty and everlasting God, who dost not forbid the images of Thy Saints to be carved or painted, so that as often as we behold them with our bodily eyes, so often we may meditate with the eyes of memory upon their deeds and holiness, that we may imitate them: deign, we beseech Thee, to bless<span class="text-crimson">✠</span> and sanctify<span class="text-crimson">✠</span> this image made in honour and memory of Thine only-begotten Son, our Lord Jesus Christ; and grant that whosoever before it shall humbly strive to worship and honour Thine only-begotten Son, may by His merits and intercession obtain grace from Thee in this life and everlasting glory in the life to come. Through the same Christ our Lord.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+              </div>
+              <p class="italic text-crimson-dark text-sm">The statue of the Infant Jesus is sprinkled with holy water and incensed.</p>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">III. Rite of Blessing the Crib &amp; Placing the Infant Jesus</summary>
+            <div class="px-4 py-4 space-y-4 text-[17px] leading-relaxed">
+              <ol class="list-decimal pl-6 space-y-3">
+                <li><strong>Preparation.</strong> Arrange Our Lady, St. Joseph, the ox, the ass and the shepherds beforehand, leaving the manger empty. Keep the Infant Jesus veiled on a small cushion or linen cloth. Prepare holy water, the thurible with incense, and two lighted candles.</li>
+                <li><strong>Procession.</strong> Before Midnight Mass (or according to local custom), clergy and servers go in procession to the crib while the choir sings <span class="italic">Adeste Fideles</span> or the Martyrology announcement of the Nativity.</li>
+                <li><strong>Blessing.</strong> Say I. <span class="italic">Benedictio Præsepii</span>; sprinkle and incense the crib. Unveil the Infant Jesus and say II. <span class="italic">Benedictio Imaginis</span>, then sprinkle with holy water.</li>
+                <li><strong>Placing the Infant.</strong> As <span class="italic">Adeste Fideles</span> or <span class="italic">Puer Natus in Bethlehem</span> begins, the priest genuflects, reverently kisses the Infant Jesus and places Him in the manger. He rises and incenses the crib and the Infant three times.</li>
+                <li><strong>Concluding Collect</strong> (below).</li>
+              </ol>
+              <p class="font-cinzel font-bold text-crimson pt-2">Concluding Collect</p>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">Latin</p><p><span class="text-crimson font-bold">℣.</span> Verbum caro factum est, allelúja.<br><span class="text-crimson font-bold">℟.</span> Et habitávit in nobis, allelúja.<br><span class="text-crimson font-bold">℣.</span> Dóminus vobíscum.<br><span class="text-crimson font-bold">℟.</span> Et cum spíritu tuo.</p><p><strong>Orémus.</strong></p><p>Concéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+                <div class="space-y-2"><p class="font-sans text-[11px] font-bold uppercase tracking-wider text-gold-dark">English</p><p><span class="text-crimson font-bold">℣.</span> The Word was made flesh, alleluia.<br><span class="text-crimson font-bold">℟.</span> And dwelt among us, alleluia.<br><span class="text-crimson font-bold">℣.</span> The Lord be with you.<br><span class="text-crimson font-bold">℟.</span> And with thy spirit.</p><p><strong>Let us pray.</strong></p><p>Grant, we beseech Thee, almighty God, that the new birth in the flesh of Thine only-begotten Son may set us free, whom the ancient bondage holds beneath the yoke of sin. Through the same Lord Jesus Christ, Thy Son, who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.<br><span class="text-crimson font-bold">℟.</span> Amen.</p></div>
+              </div>
+            </div>
+          </details>
+
+          <details class="group border border-stone-200 rounded-lg">
+            <summary class="cursor-pointer px-4 py-2.5 font-cinzel font-bold text-crimson bg-parchment rounded-lg">Traditional Keeping of the Crib</summary>
+            <div class="px-4 py-4 space-y-4 text-[17px] leading-relaxed">
+              <ul class="list-disc pl-6 space-y-3">
+                <li><strong>Christmas to the Epiphany.</strong> The Infant Jesus remains in the centre of the crib, adored by the shepherds.</li>
+                <li><strong>Epiphany (6 January).</strong> The Three Magi (Caspar, Melchior and Balthasar) are brought before the crib with gold, frankincense and myrrh.</li>
+                <li><strong>Candlemas (2 February).</strong> By traditional Roman custom the crib remains until the Feast of the Purification of the Blessed Virgin Mary, which closes the Christmas cycle.</li>
               </ul>
             </div>
           </details>
@@ -2479,6 +2562,7 @@
     document.getElementById('openPietaBtn').addEventListener('click', () => openEnchiridion('pieta'));
     document.getElementById('openBridget12Btn').addEventListener('click', () => openEnchiridion('bridget12'));
     document.getElementById('openConcordanceBtn').addEventListener('click', () => openEnchiridion('concordance'));
+    document.getElementById('openLiturgyBtn').addEventListener('click', () => openEnchiridion('liturgy'));
     document.getElementById('closeEnchiridionBtn').addEventListener('click', closeEnchiridion);
     document.getElementById('modalBackdrop').addEventListener('click', closeEnchiridion);
 
